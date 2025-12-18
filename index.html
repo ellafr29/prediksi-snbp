@@ -3015,113 +3015,42 @@
         let prodiPassingGrade = 0;
         let matchCategory = 'other'; // 'exact', 'fakultas', 'other'
         
-        // Try to find matching program with more flexible matching
+        // Try to find matching program
         const prodiKeys = Object.keys(uni.prodi);
-        const prodiTujuanLower = prodiTujuan.toLowerCase().trim();
-        
-        // First try: exact or very close match
-        let matchingProdi = prodiKeys.find(p => {
-          const pLower = p.toLowerCase();
-          return pLower === prodiTujuanLower || 
-                 pLower.includes(prodiTujuanLower) || 
-                 prodiTujuanLower.includes(pLower);
-        });
-        
-        // Second try: partial word matching for common abbreviations and variations
-        if (!matchingProdi) {
-          // Remove common words and try matching key terms
-          const prodiKeywords = prodiTujuanLower
-            .replace(/\b(ilmu|teknik|pendidikan|program studi|prodi|jurusan)\b/g, '')
-            .trim()
-            .split(/\s+/);
-          
-          matchingProdi = prodiKeys.find(p => {
-            const pLower = p.toLowerCase();
-            return prodiKeywords.some(keyword => 
-              keyword.length > 3 && (pLower.includes(keyword) || keyword.includes(pLower))
-            );
-          });
-        }
-        
-        // Third try: look for similar field prodi if exact match not found
-        if (!matchingProdi) {
-          // Group similar fields
-          const fieldGroups = {
-            'informatika': ['teknik informatika', 'ilmu komputer', 'sistem informasi', 'teknologi informasi', 'teknik komputer'],
-            'kedokteran': ['pendidikan dokter', 'kedokteran', 'kedokteran gigi', 'kedokteran hewan'],
-            'teknik elektro': ['teknik elektro', 'teknik telekomunikasi', 'teknik elektronika'],
-            'manajemen': ['manajemen', 'manajemen bisnis', 'administrasi bisnis', 'bisnis'],
-            'akuntansi': ['akuntansi', 'akuntansi manajemen', 'akuntansi syariah'],
-            'hukum': ['ilmu hukum', 'hukum', 'hukum keluarga'],
-            'ekonomi': ['ekonomi', 'ekonomi pembangunan', 'ekonomi syariah'],
-            'matematika': ['matematika', 'pendidikan matematika', 'tadris matematika'],
-            'bahasa inggris': ['bahasa inggris', 'sastra inggris', 'pendidikan bahasa inggris', 'tadris bahasa inggris'],
-            'komunikasi': ['ilmu komunikasi', 'komunikasi', 'jurnalistik'],
-            'psikologi': ['psikologi'],
-            'arsitektur': ['arsitektur', 'desain interior'],
-            'teknik sipil': ['teknik sipil', 'teknik sipil dan lingkungan'],
-            'farmasi': ['farmasi', 'analisis farmasi'],
-            'biologi': ['biologi', 'pendidikan biologi'],
-            'fisika': ['fisika', 'pendidikan fisika'],
-            'kimia': ['kimia', 'teknik kimia', 'kimia industri'],
-            'pertanian': ['agribisnis', 'agroteknologi', 'teknologi pertanian', 'agronomi'],
-            'perikanan': ['budidaya perikanan', 'teknologi hasil perikanan', 'perikanan']
-          };
-          
-          // Find which group the target prodi belongs to
-          let targetGroup = null;
-          for (const [group, variants] of Object.entries(fieldGroups)) {
-            if (variants.some(v => prodiTujuanLower.includes(v) || v.includes(prodiTujuanLower))) {
-              targetGroup = variants;
-              break;
-            }
-          }
-          
-          // If we found a group, look for any prodi in that group
-          if (targetGroup) {
-            matchingProdi = prodiKeys.find(p => {
-              const pLower = p.toLowerCase();
-              return targetGroup.some(v => pLower.includes(v) || v.includes(pLower));
-            });
-          }
-        }
-        
-        // Check if fakultas matches
-        const fakultasMatch = uni.popular.some(fak => 
-          fakultasTujuan.toLowerCase().includes(fak.toLowerCase()) || 
-          fak.toLowerCase().includes(fakultasTujuan.toLowerCase())
+        const matchingProdi = prodiKeys.find(p => 
+          p.toLowerCase().includes(prodiTujuan.toLowerCase()) || 
+          prodiTujuan.toLowerCase().includes(p.toLowerCase())
         );
         
         if (matchingProdi) {
           selectedProdi = matchingProdi;
           prodiPassingGrade = uni.prodi[matchingProdi];
           
+          // Check if fakultas also matches
+          const fakultasMatch = uni.popular.some(fak => 
+            fakultasTujuan.toLowerCase().includes(fak.toLowerCase()) || 
+            fak.toLowerCase().includes(fakultasTujuan.toLowerCase())
+          );
+          
           if (fakultasMatch) {
             matchCategory = 'exact'; // Both fakultas and prodi match
           } else {
-            matchCategory = 'fakultas'; // Only prodi matches (treat as fakultas level match)
+            matchCategory = 'other'; // Only prodi matches
           }
         } else {
-          // If no match found at all, select the most relevant prodi from the university
-          // Prefer prodi from matching fakultas if available
+          selectedProdi = prodiKeys[0];
+          prodiPassingGrade = uni.prodi[prodiKeys[0]];
+          
+          // Check if at least fakultas matches
+          const fakultasMatch = uni.popular.some(fak => 
+            fakultasTujuan.toLowerCase().includes(fak.toLowerCase()) || 
+            fak.toLowerCase().includes(fakultasTujuan.toLowerCase())
+          );
+          
           if (fakultasMatch) {
-            // Find prodi related to the fakultas
-            const fakultasRelatedProdi = prodiKeys.find(p => {
-              const pLower = p.toLowerCase();
-              return uni.popular.some(fak => {
-                const fakLower = fak.toLowerCase();
-                return (fakultasTujuan.toLowerCase().includes(fakLower) || fakLower.includes(fakultasTujuan.toLowerCase())) &&
-                       (pLower.includes(fakLower) || fakLower.includes(pLower));
-              });
-            });
-            
-            selectedProdi = fakultasRelatedProdi || prodiKeys[0];
-            prodiPassingGrade = uni.prodi[selectedProdi];
-            matchCategory = 'fakultas';
+            matchCategory = 'fakultas'; // Only fakultas matches
           } else {
-            selectedProdi = prodiKeys[0];
-            prodiPassingGrade = uni.prodi[selectedProdi];
-            matchCategory = 'other';
+            matchCategory = 'other'; // Neither matches
           }
         }
 
@@ -3598,5 +3527,5 @@
       });
     });
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9afc4ee5a47c603f',t:'MTc2NjAzNjI0NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9afc4be335f1603f',t:'MTc2NjAzNjEyMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
