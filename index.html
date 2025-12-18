@@ -1,0 +1,3602 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prediksi Kelulusan SNBP 2026</title>
+  <script src="/_sdk/data_sdk.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    .gradient-bg {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    
+    .card-shadow {
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .result-card {
+      animation: slideIn 0.5s ease-out;
+    }
+    
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .loading-spinner {
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      border-top: 3px solid white;
+      width: 24px;
+      height: 24px;
+      animation: spin 1s linear infinite;
+    }
+    
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+ </head>
+ <body class="h-full">
+  <div id="app" class="w-full h-full overflow-auto"><!-- Hero Section -->
+   <div class="gradient-bg w-full text-white py-20 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+     <h1 id="judul-utama" class="text-5xl font-bold mb-6">Prediksi Kelulusan SNBP 2026</h1>
+     <p id="deskripsi-hero" class="text-xl opacity-90">Cek peluang kelulusan Anda di universitas impian dengan sistem prediksi berbasis data</p>
+    </div>
+   </div><!-- Form Section -->
+   <div class="w-full bg-gray-50 py-16 px-6">
+    <div class="max-w-3xl mx-auto">
+     <div class="bg-white rounded-2xl p-8 card-shadow">
+      <h2 id="judul-form" class="text-3xl font-bold text-gray-800 mb-8 text-center">Isi Data Prediksi</h2>
+      <form id="prediction-form" class="space-y-6">
+       <div><label for="nama" class="block text-sm font-semibold text-gray-700 mb-2">Nama Lengkap</label> <input type="text" id="nama" name="nama" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Masukkan nama lengkap Anda">
+       </div>
+       <div><label for="asal-sekolah" class="block text-sm font-semibold text-gray-700 mb-2">Asal Sekolah</label> <input type="text" id="asal-sekolah" name="asal-sekolah" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Contoh: SMA Negeri 1 Jakarta / MA Al-Azhar / SMK Negeri 2 Surabaya">
+       </div>
+       <div><label for="akreditasi-sekolah" class="block text-sm font-semibold text-gray-700 mb-2">Akreditasi Sekolah</label> <select id="akreditasi-sekolah" name="akreditasi-sekolah" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"> <option value="">Pilih akreditasi sekolah</option> <option value="A">A (Unggul)</option> <option value="B">B (Baik)</option> <option value="C">C (Cukup)</option> <option value="Belum Terakreditasi">Belum Terakreditasi</option> </select>
+       </div>
+       <div><label for="jurusan-asal" class="block text-sm font-semibold text-gray-700 mb-2">Jurusan Asal</label> <select id="jurusan-asal" name="jurusan-asal" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"> <option value="">Pilih jurusan asal</option> <option value="IPA">IPA (Ilmu Pengetahuan Alam)</option> <option value="IPS">IPS (Ilmu Pengetahuan Sosial)</option> <option value="Bahasa">Bahasa</option> </select>
+       </div>
+       <div><label for="jenjang-tujuan" class="block text-sm font-semibold text-gray-700 mb-2">Jenjang Pendidikan Tujuan</label> <select id="jenjang-tujuan" name="jenjang-tujuan" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"> <option value="">Pilih jenjang pendidikan</option> <option value="D3">D3 (Diploma 3) - Passing grade 15% lebih rendah</option> <option value="D4">D4 (Diploma 4 / Sarjana Terapan) - Passing grade 10% lebih rendah</option> <option value="S1">S1 (Sarjana) - Passing grade standar</option> </select>
+        <p class="text-xs text-gray-500 mt-2">💡 Tip: D3/D4 cocok untuk pendidikan di Politeknik, S1 untuk universitas</p>
+       </div>
+       <div class="bg-purple-50 p-6 rounded-lg space-y-4">
+        <h3 class="font-bold text-gray-800 text-lg mb-4">Nilai Mata Pelajaran (Semester 1-5)</h3>
+        <p class="text-sm text-gray-600 mb-4">Input nilai akan disesuaikan otomatis dengan jurusan yang dipilih</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+         <div><label for="nilai-matematika" class="block text-sm font-semibold text-gray-700 mb-2">Matematika</label> <input type="number" id="nilai-matematika" name="nilai-matematika" required min="0" max="100" step="0.01" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="0-100">
+         </div>
+         <div><label for="nilai-bahasa-indonesia" class="block text-sm font-semibold text-gray-700 mb-2">Bahasa Indonesia</label> <input type="number" id="nilai-bahasa-indonesia" name="nilai-bahasa-indonesia" required min="0" max="100" step="0.01" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="0-100">
+         </div>
+         <div><label for="nilai-bahasa-inggris" class="block text-sm font-semibold text-gray-700 mb-2">Bahasa Inggris</label> <input type="number" id="nilai-bahasa-inggris" name="nilai-bahasa-inggris" required min="0" max="100" step="0.01" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="0-100">
+         </div>
+         <div id="mapel-1-container"><label for="nilai-mapel-1" id="label-mapel-1" class="block text-sm font-semibold text-gray-700 mb-2">Mata Pelajaran 1</label> <input type="number" id="nilai-mapel-1" name="nilai-mapel-1" required min="0" max="100" step="0.01" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="0-100">
+         </div>
+         <div id="mapel-2-container"><label for="nilai-mapel-2" id="label-mapel-2" class="block text-sm font-semibold text-gray-700 mb-2">Mata Pelajaran 2</label> <input type="number" id="nilai-mapel-2" name="nilai-mapel-2" required min="0" max="100" step="0.01" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="0-100">
+         </div>
+         <div id="mapel-3-container"><label for="nilai-mapel-3" id="label-mapel-3" class="block text-sm font-semibold text-gray-700 mb-2">Mata Pelajaran 3</label> <input type="number" id="nilai-mapel-3" name="nilai-mapel-3" required min="0" max="100" step="0.01" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="0-100">
+         </div>
+        </div>
+       </div>
+       <div><label for="kejuaraan" class="block text-sm font-semibold text-gray-700 mb-2">Kejuaraan / Prestasi (Wajib Diisi)</label> <textarea id="kejuaraan" name="kejuaraan" required rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Contoh: Juara 1 Olimpiade Matematika Tingkat Provinsi 2023, Juara 2 Lomba Karya Ilmiah Remaja 2022, atau tulis 'Tidak ada' jika tidak memiliki"></textarea>
+       </div>
+       <div><label for="fakultas-tujuan" class="block text-sm font-semibold text-gray-700 mb-2">Fakultas Tujuan</label> <input type="text" id="fakultas-tujuan" name="fakultas-tujuan" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Contoh: Fakultas Teknik">
+       </div>
+       <div><label for="prodi-tujuan" class="block text-sm font-semibold text-gray-700 mb-2">Program Studi Tujuan</label> <input type="text" id="prodi-tujuan" name="prodi-tujuan" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Contoh: Teknik Informatika">
+       </div><button type="submit" id="submit-btn" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-4 px-6 rounded-lg transition duration-300 flex items-center justify-center"> <span id="submit-text">Prediksi Sekarang</span> </button>
+      </form>
+     </div><!-- Result Section -->
+     <div id="result-section" class="mt-8 hidden">
+      <div class="bg-white rounded-2xl p-8 card-shadow result-card">
+       <h3 class="text-3xl font-bold text-gray-800 mb-2 text-center">Hasil Prediksi Kelulusan</h3>
+       <p class="text-center text-gray-600 mb-2">Berdasarkan profil akademik dan akreditasi sekolah Anda</p>
+       <p class="text-center text-sm text-purple-600 font-semibold mb-8">10 Rekomendasi Universitas &amp; Politeknik Terbaik</p>
+       <div id="recommendations-container" class="space-y-4 mb-8"><!-- Recommendations will be inserted here -->
+       </div>
+       <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl p-6 border-2 border-blue-200">
+        <h4 class="text-xl font-bold text-gray-800 mb-4">💡 Rekomendasi Jurusan Alternatif</h4>
+        <p class="text-sm text-gray-600 mb-4">Berdasarkan nilai Anda, berikut jurusan lain yang sesuai:</p>
+        <div id="alternative-recommendations" class="space-y-3"><!-- Alternative recommendations will be inserted here -->
+        </div>
+       </div><button id="reset-btn" class="w-full mt-8 bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300"> Prediksi Lagi </button>
+      </div>
+     </div>
+    </div>
+   </div><!-- Footer -->
+   <div class="w-full bg-gray-800 text-white py-8 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+     <p id="teks-footer" class="text-gray-300">© 2024 Prediksi SNBP. Semua data bersifat prediksi dan tidak menjamin kelulusan.</p>
+    </div>
+   </div>
+  </div>
+  <script>
+    const defaultConfig = {
+      judul_utama: "Prediksi Kelulusan SNBP 2026",
+      deskripsi_hero: "Cek peluang kelulusan Anda di universitas impian dengan sistem prediksi berbasis data",
+      judul_form: "Isi Data Prediksi",
+      tombol_submit: "Prediksi Sekarang",
+      teks_footer: "© 2024 Prediksi SNBP. Semua data bersifat prediksi dan tidak menjamin kelulusan.",
+      background_color: "#667eea",
+      surface_color: "#ffffff",
+      text_color: "#1f2937",
+      primary_action_color: "#7c3aed",
+      secondary_action_color: "#4b5563",
+      font_family: "system-ui",
+      font_size: 16
+    };
+
+    async function onConfigChange(config) {
+      const customFont = config.font_family || defaultConfig.font_family;
+      const baseFontStack = 'system-ui, -apple-system, sans-serif';
+      const baseSize = config.font_size || defaultConfig.font_size;
+      
+      const backgroundColor = config.background_color || defaultConfig.background_color;
+      const surfaceColor = config.surface_color || defaultConfig.surface_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const primaryActionColor = config.primary_action_color || defaultConfig.primary_action_color;
+      const secondaryActionColor = config.secondary_action_color || defaultConfig.secondary_action_color;
+
+      document.documentElement.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      document.body.style.fontFamily = `${customFont}, ${baseFontStack}`;
+
+      document.getElementById('judul-utama').textContent = config.judul_utama || defaultConfig.judul_utama;
+      document.getElementById('judul-utama').style.fontSize = `${baseSize * 2}px`;
+      document.getElementById('judul-utama').style.fontFamily = `${customFont}, ${baseFontStack}`;
+
+      document.getElementById('deskripsi-hero').textContent = config.deskripsi_hero || defaultConfig.deskripsi_hero;
+      document.getElementById('deskripsi-hero').style.fontSize = `${baseSize * 1.25}px`;
+      document.getElementById('deskripsi-hero').style.fontFamily = `${customFont}, ${baseFontStack}`;
+
+      document.getElementById('judul-form').textContent = config.judul_form || defaultConfig.judul_form;
+      document.getElementById('judul-form').style.fontSize = `${baseSize * 1.75}px`;
+      document.getElementById('judul-form').style.fontFamily = `${customFont}, ${baseFontStack}`;
+      document.getElementById('judul-form').style.color = textColor;
+
+      document.getElementById('submit-text').textContent = config.tombol_submit || defaultConfig.tombol_submit;
+      document.getElementById('submit-text').style.fontSize = `${baseSize}px`;
+
+      document.getElementById('teks-footer').textContent = config.teks_footer || defaultConfig.teks_footer;
+      document.getElementById('teks-footer').style.fontSize = `${baseSize * 0.875}px`;
+
+      const heroSection = document.querySelector('.gradient-bg');
+      heroSection.style.background = `linear-gradient(135deg, ${backgroundColor} 0%, ${backgroundColor}dd 100%)`;
+
+      const cards = document.querySelectorAll('.bg-white');
+      cards.forEach(card => {
+        card.style.backgroundColor = surfaceColor;
+      });
+
+      const labels = document.querySelectorAll('label');
+      labels.forEach(label => {
+        label.style.color = textColor;
+        label.style.fontSize = `${baseSize * 0.875}px`;
+      });
+
+      const submitBtn = document.getElementById('submit-btn');
+      submitBtn.style.backgroundColor = primaryActionColor;
+      submitBtn.style.fontSize = `${baseSize}px`;
+
+      const resetBtn = document.getElementById('reset-btn');
+      if (resetBtn) {
+        resetBtn.style.backgroundColor = secondaryActionColor;
+        resetBtn.style.fontSize = `${baseSize}px`;
+      }
+    }
+
+    function predictUniversities(jurusanAsal, nilaiRataRata, fakultasTujuan, prodiTujuan, hasAchievements, akreditasiSekolah, jenjangTujuan, kejuaraanText, allNilai) {
+      const universities = [
+        { 
+          name: "Universitas Indonesia", 
+          type: "PTN", 
+          cutoff: 86, 
+          popular: ["Teknik", "Kedokteran", "Ekonomi", "Hukum", "MIPA", "Ilmu Sosial", "Psikologi"], 
+          prodi: {
+            "Pendidikan Dokter": 90.8,
+            "Kedokteran Gigi": 88.5,
+            "Teknik Informatika": 87.5,
+            "Ilmu Hukum": 87.1,
+            "Psikologi": 86.8,
+            "Teknik Komputer": 86.5,
+            "Akuntansi": 86.0,
+            "Teknik Elektro": 85.6,
+            "Manajemen": 85.2,
+            "Ilmu Komunikasi": 84.8,
+            "Hubungan Internasional": 84.5,
+            "Teknik Sipil": 84.1,
+            "Arsitektur": 83.8,
+            "Teknik Industri": 83.5,
+            "Farmasi": 83.2,
+            "Kesehatan Masyarakat": 82.8,
+            "Ilmu Administrasi Fiskal": 82.5,
+            "Matematika": 82.2,
+            "Fisika": 81.8,
+            "Kimia": 81.5,
+            "Biologi": 81.2,
+            "Teknik Kimia": 80.9,
+            "Teknik Mesin": 80.6,
+            "Teknik Metalurgi": 80.3,
+            "Sastra Indonesia": 80.0
+          }
+        },
+        { 
+          name: "Institut Teknologi Bandung", 
+          type: "PTN", 
+          cutoff: 84, 
+          popular: ["Teknik", "MIPA", "Seni", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 88.6,
+            "Teknik Elektro": 86.9,
+            "Arsitektur": 86.2,
+            "Teknik Mesin": 85.1,
+            "Teknik Industri": 84.8,
+            "Teknik Kimia": 84.5,
+            "Teknik Sipil": 84.3,
+            "Matematika": 84.0,
+            "Teknik Penerbangan": 83.8,
+            "Teknik Perminyakan": 83.6,
+            "Fisika": 83.2,
+            "Desain Komunikasi Visual": 82.8,
+            "Teknik Geodesi": 82.5,
+            "Manajemen": 82.1,
+            "Teknik Lingkungan": 81.9,
+            "Kimia": 81.7,
+            "Teknik Material": 81.5,
+            "Desain Interior": 81.3,
+            "Desain Produk": 81.1,
+            "Astronomi": 80.9,
+            "Farmasi": 80.7,
+            "Seni Rupa": 80.5,
+            "Kewirausahaan": 80.3,
+            "Perencanaan Wilayah dan Kota": 80.1,
+            "Biologi": 79.9
+          }
+        },
+        { 
+          name: "Universitas Gadjah Mada", 
+          type: "PTN", 
+          cutoff: 83, 
+          popular: ["Teknik", "Kedokteran", "Hukum", "Ekonomi", "Pertanian", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 90.0,
+            "Kedokteran Gigi": 87.8,
+            "Teknik Informatika": 86.7,
+            "Ilmu Hukum": 86.2,
+            "Teknik Elektro": 85.9,
+            "Akuntansi": 85.5,
+            "Arsitektur": 85.2,
+            "Teknik Sipil": 84.8,
+            "Manajemen": 84.4,
+            "Ilmu Komputer": 84.1,
+            "Psikologi": 83.8,
+            "Teknik Kimia": 83.6,
+            "Farmasi": 83.2,
+            "Hubungan Internasional": 83.0,
+            "Ilmu Komunikasi": 82.8,
+            "Teknik Mesin": 82.6,
+            "Teknik Industri": 82.4,
+            "Agronomi": 82.0,
+            "Matematika": 81.8,
+            "Fisika": 81.6,
+            "Kimia": 81.4,
+            "Biologi": 81.2,
+            "Kedokteran Hewan": 81.0,
+            "Ilmu Ekonomi": 80.8,
+            "Kesehatan Masyarakat": 80.6
+          }
+        },
+        { 
+          name: "Institut Pertanian Bogor", 
+          type: "PTN", 
+          cutoff: 79, 
+          popular: ["Pertanian", "MIPA", "Ekonomi", "Kehutanan", "Perikanan"], 
+          prodi: {
+            "Ilmu Komputer": 83.8,
+            "Teknologi Informasi": 83.2,
+            "Teknik Sipil dan Lingkungan": 82.8,
+            "Manajemen": 82.1,
+            "Agribisnis": 81.5,
+            "Agronomi": 80.8,
+            "Matematika": 80.2,
+            "Teknologi Pangan": 79.8,
+            "Gizi Masyarakat": 79.5,
+            "Kehutanan": 79.1,
+            "Teknologi Hasil Perikanan": 78.5,
+            "Ekonomi Pembangunan": 78.2,
+            "Biologi": 77.8,
+            "Statistika": 77.5,
+            "Proteksi Tanaman": 77.2,
+            "Ilmu Tanah": 76.9,
+            "Kedokteran Hewan": 76.6,
+            "Peternakan": 76.3,
+            "Teknologi Industri Pertanian": 76.0,
+            "Arsitektur Lanskap": 75.7,
+            "Ilmu Keluarga dan Konsumen": 75.4,
+            "Budidaya Perairan": 75.1,
+            "Ilmu dan Teknologi Kelautan": 74.8,
+            "Meteorologi Terapan": 74.5,
+            "Biokimia": 74.2
+          }
+        },
+        { 
+          name: "Universitas Airlangga", 
+          type: "PTN", 
+          cutoff: 81, 
+          popular: ["Kedokteran", "Farmasi", "Ekonomi", "Hukum", "Kesehatan"], 
+          prodi: {
+            "Pendidikan Dokter": 89.2,
+            "Kedokteran Gigi": 86.6,
+            "Farmasi": 85.9,
+            "Kedokteran Hewan": 85.5,
+            "Ilmu Hukum": 85.1,
+            "Akuntansi": 84.5,
+            "Psikologi": 84.0,
+            "Ilmu Keperawatan": 83.6,
+            "Manajemen": 83.2,
+            "Ilmu Administrasi Negara": 82.8,
+            "Kesehatan Masyarakat": 82.1,
+            "Ilmu Komunikasi": 81.6,
+            "Ekonomi Pembangunan": 81.0,
+            "Sistem Informasi": 80.6,
+            "Matematika": 80.2,
+            "Fisika": 79.8,
+            "Kimia": 79.5,
+            "Biologi": 79.2,
+            "Hubungan Internasional": 78.9,
+            "Ilmu Politik": 78.6,
+            "Sosiologi": 78.3,
+            "Sastra Inggris": 78.0,
+            "Teknik Lingkungan": 77.7,
+            "Ilmu Gizi": 77.4,
+            "Kebidanan": 77.1
+          }
+        },
+        { 
+          name: "Universitas Diponegoro", 
+          type: "PTN", 
+          cutoff: 78, 
+          popular: ["Teknik", "Ekonomi", "Hukum", "Kedokteran", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 87.1,
+            "Kedokteran Gigi": 84.8,
+            "Teknik Informatika": 83.8,
+            "Ilmu Hukum": 83.2,
+            "Akuntansi": 82.6,
+            "Teknik Industri": 82.1,
+            "Psikologi": 81.8,
+            "Manajemen": 81.5,
+            "Teknik Elektro": 81.2,
+            "Teknik Sipil": 80.8,
+            "Farmasi": 80.5,
+            "Statistika": 80.2,
+            "Ilmu Komunikasi": 79.6,
+            "Matematika": 79.1,
+            "Teknik Kimia": 78.8,
+            "Teknik Mesin": 78.5,
+            "Fisika": 78.2,
+            "Kimia": 77.9,
+            "Biologi": 77.6,
+            "Ilmu Gizi": 77.3,
+            "Kesehatan Masyarakat": 77.0,
+            "Teknik Lingkungan": 76.7,
+            "Ekonomi Pembangunan": 76.4,
+            "Ilmu Administrasi Bisnis": 76.1,
+            "Peternakan": 75.8
+          }
+        },
+        { 
+          name: "Institut Teknologi Sepuluh Nopember", 
+          type: "PTN", 
+          cutoff: 80, 
+          popular: ["Teknik", "MIPA", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 86.0,
+            "Teknik Komputer": 85.5,
+            "Teknik Elektro": 84.8,
+            "Teknik Perkapalan": 84.1,
+            "Sistem Informasi": 83.5,
+            "Teknik Mesin": 82.8,
+            "Arsitektur": 82.5,
+            "Matematika": 82.2,
+            "Teknik Sipil": 81.6,
+            "Teknik Industri": 81.3,
+            "Fisika": 81.0,
+            "Teknik Material": 80.7,
+            "Manajemen Bisnis": 80.5,
+            "Teknik Kimia": 80.1,
+            "Teknik Lingkungan": 79.8,
+            "Desain Produk Industri": 79.5,
+            "Kimia": 79.2,
+            "Teknik Kelautan": 78.9,
+            "Teknik Transportasi Laut": 78.6,
+            "Statistika": 78.3,
+            "Biologi": 78.0,
+            "Teknik Geomatika": 77.7,
+            "Perencanaan Wilayah dan Kota": 77.4,
+            "Teknik Biomedik": 77.1,
+            "Teknik Geofisika": 76.8
+          }
+        },
+        { 
+          name: "Universitas Brawijaya", 
+          type: "PTN", 
+          cutoff: 77, 
+          popular: ["Teknik", "Pertanian", "Ekonomi", "Hukum", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 85.8,
+            "Teknik Informatika": 83.1,
+            "Ilmu Hukum": 82.2,
+            "Akuntansi": 81.6,
+            "Manajemen": 81.0,
+            "Teknik Sipil": 80.4,
+            "Agribisnis": 79.8,
+            "Matematika": 79.2,
+            "Teknologi Hasil Pertanian": 78.6,
+            "Ekonomi Pembangunan": 78.1
+          }
+        },
+        { 
+          name: "Universitas Padjadjaran", 
+          type: "PTN", 
+          cutoff: 79, 
+          popular: ["Kedokteran", "Hukum", "Komunikasi", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 88.1,
+            "Farmasi": 85.5,
+            "Ilmu Hukum": 84.8,
+            "Akuntansi": 84.1,
+            "Ilmu Komunikasi": 83.4,
+            "Psikologi": 83.0,
+            "Manajemen": 82.5,
+            "Statistika": 81.2,
+            "Matematika": 80.6,
+            "Administrasi Bisnis": 80.0
+          }
+        },
+        { 
+          name: "Universitas Hasanuddin", 
+          type: "PTN", 
+          cutoff: 76, 
+          popular: ["Teknik", "Kedokteran", "Ekonomi", "Hukum", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 85.2,
+            "Teknik Informatika": 81.8,
+            "Ilmu Hukum": 81.1,
+            "Akuntansi": 80.5,
+            "Manajemen": 79.9,
+            "Teknik Sipil": 79.4,
+            "Farmasi": 79.0,
+            "Matematika": 78.2,
+            "Ilmu Komunikasi": 77.6,
+            "Ekonomi Pembangunan": 77.1
+          }
+        },
+        { 
+          name: "Universitas Sebelas Maret", 
+          type: "PTN", 
+          cutoff: 75, 
+          popular: ["Teknik", "Ekonomi", "Hukum", "Kedokteran", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 84.5,
+            "Teknik Informatika": 81.1,
+            "Ilmu Hukum": 80.4,
+            "Akuntansi": 79.8,
+            "Manajemen": 79.2,
+            "Farmasi": 78.7,
+            "Teknik Sipil": 78.1,
+            "Matematika": 77.5,
+            "Ilmu Komunikasi": 77.0,
+            "Ekonomi Pembangunan": 76.4
+          }
+        },
+        { 
+          name: "Universitas Andalas", 
+          type: "PTN", 
+          cutoff: 74, 
+          popular: ["Teknik", "Kedokteran", "Ekonomi", "Pertanian", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 84.0,
+            "Farmasi": 80.8,
+            "Teknik Informatika": 80.2,
+            "Ilmu Hukum": 79.6,
+            "Akuntansi": 79.0,
+            "Manajemen": 78.5,
+            "Teknik Sipil": 77.9,
+            "Agribisnis": 77.4,
+            "Matematika": 76.8,
+            "Ekonomi Pembangunan": 76.3
+          }
+        },
+        { 
+          name: "Universitas Sumatera Utara", 
+          type: "PTN", 
+          cutoff: 74, 
+          popular: ["Teknik", "Kedokteran", "Ekonomi", "Hukum", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 83.8,
+            "Teknik Informatika": 80.0,
+            "Ilmu Hukum": 79.4,
+            "Akuntansi": 78.8,
+            "Farmasi": 78.3,
+            "Manajemen": 77.8,
+            "Teknik Sipil": 77.2,
+            "Matematika": 76.6,
+            "Teknik Industri": 76.1,
+            "Ekonomi Pembangunan": 75.6
+          }
+        },
+        { 
+          name: "Universitas Negeri Jakarta", 
+          type: "PTN", 
+          cutoff: 73, 
+          popular: ["Pendidikan", "Ekonomi", "Teknik", "MIPA", "Bahasa"], 
+          prodi: {
+            "Pendidikan Matematika": 79.1,
+            "Akuntansi": 78.2,
+            "Teknik Informatika": 77.6,
+            "Pendidikan Bahasa Inggris": 77.0,
+            "Matematika": 76.5,
+            "Pendidikan Ekonomi": 75.9,
+            "Manajemen": 75.4,
+            "Ilmu Komunikasi": 74.8,
+            "Pendidikan IPA": 74.3,
+            "Sastra Indonesia": 73.8
+          }
+        },
+        { 
+          name: "Universitas Negeri Yogyakarta", 
+          type: "PTN", 
+          cutoff: 73, 
+          popular: ["Pendidikan", "Teknik", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Teknik Informatika": 78.8,
+            "Pendidikan Matematika": 78.1,
+            "Akuntansi": 77.5,
+            "Teknik Elektro": 76.9,
+            "Matematika": 76.4,
+            "Manajemen": 75.8,
+            "Pendidikan Fisika": 75.3,
+            "Pendidikan Bahasa Inggris": 74.7,
+            "Teknik Sipil": 74.2,
+            "Ekonomi Pembangunan": 73.7
+          }
+        },
+        { 
+          name: "Universitas Negeri Semarang", 
+          type: "PTN", 
+          cutoff: 71, 
+          popular: ["Pendidikan", "Teknik", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Matematika": 77.1,
+            "Teknik Informatika": 76.5,
+            "Akuntansi": 75.9,
+            "Pendidikan Bahasa Inggris": 75.4,
+            "Matematika": 74.8,
+            "Manajemen": 74.3,
+            "Teknik Elektro": 73.7,
+            "Pendidikan Ekonomi": 73.2,
+            "Ilmu Komunikasi": 72.6,
+            "Teknik Sipil": 72.1
+          }
+        },
+        { 
+          name: "Universitas Negeri Surabaya", 
+          type: "PTN", 
+          cutoff: 70, 
+          popular: ["Pendidikan", "Teknik", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Matematika": 75.6,
+            "Teknik Informatika": 75.0,
+            "Akuntansi": 74.4,
+            "Matematika": 73.8,
+            "Pendidikan Bahasa Inggris": 73.3,
+            "Manajemen": 72.7,
+            "Teknik Elektro": 72.2,
+            "Pendidikan IPA": 71.6,
+            "Pendidikan Ekonomi": 71.1,
+            "Ilmu Komunikasi": 70.5
+          }
+        },
+        { 
+          name: "Universitas Negeri Malang", 
+          type: "PTN", 
+          cutoff: 70, 
+          popular: ["Pendidikan", "Teknik", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Matematika": 75.4,
+            "Teknik Informatika": 74.8,
+            "Akuntansi": 74.2,
+            "Matematika": 73.7,
+            "Pendidikan Bahasa Inggris": 73.1,
+            "Manajemen": 72.5,
+            "Teknik Elektro": 72.0,
+            "Pendidikan Fisika": 71.4,
+            "Ekonomi Pembangunan": 70.9,
+            "Teknik Sipil": 70.3
+          }
+        },
+        { 
+          name: "Universitas Pendidikan Indonesia", 
+          type: "PTN", 
+          cutoff: 71, 
+          popular: ["Pendidikan", "Ekonomi", "MIPA", "Bahasa"], 
+          prodi: {
+            "Pendidikan Matematika": 76.5,
+            "Akuntansi": 75.9,
+            "Matematika": 75.3,
+            "Pendidikan Bahasa Inggris": 74.8,
+            "Manajemen": 74.2,
+            "Pendidikan Ekonomi": 73.7,
+            "Pendidikan IPA": 73.1,
+            "Sastra Inggris": 72.6,
+            "Pendidikan Fisika": 72.0,
+            "Ilmu Komunikasi": 71.5
+          }
+        },
+        { 
+          name: "Universitas Riau", 
+          type: "PTN", 
+          cutoff: 69, 
+          popular: ["Teknik", "Ekonomi", "Pertanian", "MIPA"], 
+          prodi: {
+            "Teknik Informatika": 74.5,
+            "Teknik Elektro": 73.8,
+            "Manajemen": 73.2,
+            "Akuntansi": 72.7,
+            "Matematika": 72.1,
+            "Agribisnis": 71.6,
+            "Teknik Sipil": 71.0,
+            "Ilmu Hukum": 70.5,
+            "Ekonomi Pembangunan": 69.9,
+            "Teknologi Hasil Pertanian": 69.4
+          }
+        },
+        { 
+          name: "Universitas Jember", 
+          type: "PTN", 
+          cutoff: 68, 
+          popular: ["Pertanian", "Teknik", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Teknik Informatika": 73.8,
+            "Agribisnis": 73.2,
+            "Akuntansi": 72.6,
+            "Manajemen": 72.1,
+            "Matematika": 71.5,
+            "Teknik Sipil": 71.0,
+            "Teknologi Hasil Pertanian": 70.4,
+            "Farmasi": 69.9,
+            "Ekonomi Pembangunan": 69.3,
+            "Ilmu Hukum": 68.8
+          }
+        },
+        { 
+          name: "Universitas Lampung", 
+          type: "PTN", 
+          cutoff: 68, 
+          popular: ["Teknik", "Ekonomi", "Pertanian", "MIPA"], 
+          prodi: {
+            "Teknik Informatika": 73.6,
+            "Teknik Sipil": 72.9,
+            "Manajemen": 72.3,
+            "Akuntansi": 71.8,
+            "Agribisnis": 71.2,
+            "Matematika": 70.7,
+            "Ekonomi Pembangunan": 70.1,
+            "Teknik Elektro": 69.6,
+            "Ilmu Hukum": 69.0,
+            "Teknologi Hasil Pertanian": 68.5
+          }
+        },
+        { 
+          name: "Universitas Udayana", 
+          type: "PTN", 
+          cutoff: 72, 
+          popular: ["Ekonomi", "Hukum", "Teknik", "Kedokteran"], 
+          prodi: {
+            "Pendidikan Dokter": 80.8,
+            "Farmasi": 78.5,
+            "Akuntansi": 77.9,
+            "Ilmu Hukum": 77.3,
+            "Teknik Informatika": 76.7,
+            "Manajemen": 76.2,
+            "Arsitektur": 75.6,
+            "Psikologi": 75.1,
+            "Teknik Sipil": 74.5,
+            "Ekonomi Pembangunan": 74.0
+          }
+        },
+        { 
+          name: "Universitas Sriwijaya", 
+          type: "PTN", 
+          cutoff: 70, 
+          popular: ["Teknik", "Ekonomi", "Kedokteran", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 79.5,
+            "Teknik Informatika": 75.8,
+            "Akuntansi": 75.2,
+            "Manajemen": 74.6,
+            "Matematika": 74.1,
+            "Teknik Sipil": 73.5,
+            "Ilmu Hukum": 73.0,
+            "Farmasi": 72.4,
+            "Ekonomi Pembangunan": 71.9,
+            "Teknik Elektro": 71.3
+          }
+        },
+        { 
+          name: "Universitas Sam Ratulangi", 
+          type: "PTN", 
+          cutoff: 68, 
+          popular: ["Teknik", "Ekonomi", "Kedokteran", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 77.8,
+            "Teknik Informatika": 73.5,
+            "Manajemen": 72.8,
+            "Akuntansi": 72.2,
+            "Matematika": 71.6,
+            "Teknik Sipil": 71.0,
+            "Farmasi": 70.5,
+            "Ekonomi Pembangunan": 69.9,
+            "Ilmu Hukum": 69.3,
+            "Agribisnis": 68.8
+          }
+        },
+        { 
+          name: "Universitas Tadulako", 
+          type: "PTN", 
+          cutoff: 65, 
+          popular: ["Teknik", "Ekonomi", "Pertanian", "MIPA"], 
+          prodi: {
+            "Teknik Informatika": 70.5,
+            "Manajemen": 69.8,
+            "Akuntansi": 69.2,
+            "Agribisnis": 68.7,
+            "Matematika": 68.1,
+            "Teknik Sipil": 67.6,
+            "Ekonomi Pembangunan": 67.0,
+            "Ilmu Hukum": 66.5,
+            "Farmasi": 65.9,
+            "Teknologi Hasil Pertanian": 65.4
+          }
+        },
+        { 
+          name: "Universitas Jambi", 
+          type: "PTN", 
+          cutoff: 66, 
+          popular: ["Ekonomi", "Teknik", "Pertanian", "MIPA"], 
+          prodi: {
+            "Manajemen": 71.2,
+            "Teknik Informatika": 70.6,
+            "Akuntansi": 70.0,
+            "Agribisnis": 69.5,
+            "Matematika": 68.9,
+            "Teknik Sipil": 68.4,
+            "Ekonomi Pembangunan": 67.8,
+            "Ilmu Hukum": 67.3,
+            "Farmasi": 66.7,
+            "Teknologi Hasil Pertanian": 66.2
+          }
+        },
+        { 
+          name: "Universitas Bengkulu", 
+          type: "PTN", 
+          cutoff: 65, 
+          popular: ["Pertanian", "Ekonomi", "Teknik", "MIPA"], 
+          prodi: {
+            "Agribisnis": 70.3,
+            "Manajemen": 69.7,
+            "Teknik Informatika": 69.1,
+            "Akuntansi": 68.6,
+            "Matematika": 68.0,
+            "Teknologi Hasil Pertanian": 67.5,
+            "Teknik Sipil": 66.9,
+            "Ekonomi Pembangunan": 66.4,
+            "Ilmu Hukum": 65.8,
+            "Farmasi": 65.3
+          }
+        },
+        { 
+          name: "Universitas Mataram", 
+          type: "PTN", 
+          cutoff: 67, 
+          popular: ["Pertanian", "Teknik", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Agribisnis": 72.0,
+            "Teknik Informatika": 71.4,
+            "Manajemen": 70.8,
+            "Akuntansi": 70.3,
+            "Matematika": 69.7,
+            "Teknik Sipil": 69.2,
+            "Teknologi Hasil Pertanian": 68.6,
+            "Ekonomi Pembangunan": 68.1,
+            "Ilmu Hukum": 67.5,
+            "Farmasi": 67.0
+          }
+        },
+        { 
+          name: "Universitas Nusa Cendana", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["Pertanian", "Ekonomi", "Teknik", "MIPA"], 
+          prodi: {
+            "Agribisnis": 69.5,
+            "Manajemen": 68.9,
+            "Teknik Informatika": 68.3,
+            "Akuntansi": 67.8,
+            "Matematika": 67.2,
+            "Teknologi Hasil Pertanian": 66.7,
+            "Teknik Sipil": 66.1,
+            "Ekonomi Pembangunan": 65.6,
+            "Ilmu Hukum": 65.0,
+            "Peternakan": 64.5
+          }
+        },
+        { 
+          name: "Universitas Pattimura", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["Ekonomi", "Teknik", "Pertanian", "MIPA"], 
+          prodi: {
+            "Manajemen": 69.3,
+            "Teknik Informatika": 68.7,
+            "Akuntansi": 68.1,
+            "Agribisnis": 67.6,
+            "Matematika": 67.0,
+            "Teknik Sipil": 66.5,
+            "Ekonomi Pembangunan": 65.9,
+            "Ilmu Hukum": 65.4,
+            "Teknologi Hasil Perikanan": 64.8,
+            "Perikanan": 64.3
+          }
+        },
+        { 
+          name: "Universitas Cenderawasih", 
+          type: "PTN", 
+          cutoff: 63, 
+          popular: ["Ekonomi", "MIPA", "Teknik", "Pertanian"], 
+          prodi: {
+            "Manajemen": 68.5,
+            "Matematika": 67.9,
+            "Teknik Informatika": 67.3,
+            "Agribisnis": 66.8,
+            "Akuntansi": 66.2,
+            "Ekonomi Pembangunan": 65.7,
+            "Ilmu Hukum": 65.1,
+            "Teknik Sipil": 64.6,
+            "Biologi": 64.0,
+            "Perikanan": 63.5
+          }
+        },
+        { 
+          name: "Universitas Mulawarman", 
+          type: "PTN", 
+          cutoff: 67, 
+          popular: ["Ekonomi", "Teknik", "Pertanian", "MIPA"], 
+          prodi: {
+            "Akuntansi": 72.3,
+            "Teknik Informatika": 71.7,
+            "Manajemen": 71.1,
+            "Agribisnis": 70.6,
+            "Matematika": 70.0,
+            "Teknik Sipil": 69.5,
+            "Ilmu Hukum": 68.9,
+            "Ekonomi Pembangunan": 68.4,
+            "Farmasi": 67.8,
+            "Teknologi Hasil Pertanian": 67.3
+          }
+        },
+        { 
+          name: "Universitas Palangkaraya", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["Ekonomi", "Teknik", "MIPA", "Pertanian"], 
+          prodi: {
+            "Manajemen": 69.7,
+            "Teknik Informatika": 69.1,
+            "Matematika": 68.5,
+            "Agribisnis": 68.0,
+            "Akuntansi": 67.4,
+            "Teknik Sipil": 66.9,
+            "Ekonomi Pembangunan": 66.3,
+            "Ilmu Hukum": 65.8,
+            "Teknologi Hasil Pertanian": 65.2,
+            "Biologi": 64.7
+          }
+        },
+        { 
+          name: "Universitas Tanjungpura", 
+          type: "PTN", 
+          cutoff: 66, 
+          popular: ["Ekonomi", "Teknik", "MIPA", "Pertanian"], 
+          prodi: {
+            "Akuntansi": 71.5,
+            "Teknik Informatika": 70.9,
+            "Manajemen": 70.3,
+            "Matematika": 69.8,
+            "Agribisnis": 69.2,
+            "Teknik Sipil": 68.7,
+            "Ilmu Hukum": 68.1,
+            "Ekonomi Pembangunan": 67.6,
+            "Farmasi": 67.0,
+            "Teknologi Hasil Pertanian": 66.5
+          }
+        },
+        { 
+          name: "Politeknik Negeri Bandung", 
+          type: "Politeknik", 
+          cutoff: 71, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 77.1,
+            "Teknik Elektro": 76.2,
+            "Teknik Mesin": 75.6,
+            "Akuntansi": 75.0,
+            "Teknik Sipil": 74.5,
+            "Administrasi Bisnis": 73.9,
+            "Teknik Kimia": 73.4,
+            "Teknik Refrigerasi": 72.8,
+            "Akuntansi Manajemen": 72.3,
+            "Teknik Konversi Energi": 71.8
+          }
+        },
+        { 
+          name: "Politeknik Elektronika Negeri Surabaya", 
+          type: "Politeknik", 
+          cutoff: 73, 
+          popular: ["Teknik"], 
+          prodi: {
+            "Teknik Informatika": 79.8,
+            "Teknik Elektro": 78.9,
+            "Teknik Komputer": 78.3,
+            "Teknik Telekomunikasi": 77.7,
+            "Sistem Pembangkit Energi": 77.2,
+            "Teknologi Multimedia": 76.6,
+            "Teknik Mekatronika": 76.1,
+            "Jaringan Komputer": 75.5,
+            "Teknologi Game": 75.0,
+            "Elektronika Industri": 74.4
+          }
+        },
+        { 
+          name: "Politeknik Negeri Jakarta", 
+          type: "Politeknik", 
+          cutoff: 71, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 76.9,
+            "Teknik Elektro": 76.0,
+            "Akuntansi": 75.4,
+            "Administrasi Bisnis": 74.8,
+            "Teknik Mesin": 74.3,
+            "Teknik Sipil": 73.7,
+            "Teknik Grafika": 73.2,
+            "Akuntansi Manajemen": 72.6,
+            "Teknik Multimedia": 72.1,
+            "Bahasa Inggris": 71.5
+          }
+        },
+        { 
+          name: "Politeknik Negeri Semarang", 
+          type: "Politeknik", 
+          cutoff: 68, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 73.8,
+            "Teknik Elektro": 72.9,
+            "Akuntansi": 72.3,
+            "Teknik Mesin": 71.7,
+            "Administrasi Bisnis": 71.2,
+            "Teknik Sipil": 70.6,
+            "Teknik Kimia": 70.1,
+            "Akuntansi Manajemen": 69.5,
+            "Teknik Refrigerasi": 69.0,
+            "Bahasa Inggris": 68.4
+          }
+        },
+        { 
+          name: "Politeknik Negeri Malang", 
+          type: "Politeknik", 
+          cutoff: 68, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 73.6,
+            "Teknik Elektro": 72.7,
+            "Teknik Sipil": 72.1,
+            "Akuntansi": 71.5,
+            "Teknik Mesin": 71.0,
+            "Administrasi Bisnis": 70.4,
+            "Teknik Kimia": 69.9,
+            "Akuntansi Manajemen": 69.3,
+            "Desain Grafis": 68.8,
+            "Bahasa Inggris": 68.2
+          }
+        },
+        { 
+          name: "Politeknik Negeri Media Kreatif", 
+          type: "Politeknik", 
+          cutoff: 69, 
+          popular: ["Seni", "Bisnis"], 
+          prodi: {
+            "Desain Grafis": 74.5,
+            "Multimedia": 73.9,
+            "Penerbitan": 73.3,
+            "Periklanan": 72.8,
+            "Fotografi": 72.2,
+            "Animasi": 71.7,
+            "Broadcasting": 71.1,
+            "Film & Video": 70.6,
+            "Desain Komunikasi Visual": 70.0,
+            "Media Digital": 69.5
+          }
+        },
+        { 
+          name: "Politeknik Negeri Bali", 
+          type: "Politeknik", 
+          cutoff: 67, 
+          popular: ["Pariwisata", "Bisnis", "Teknik"], 
+          prodi: {
+            "Manajemen Perhotelan": 72.8,
+            "Akuntansi": 72.2,
+            "Teknik Informatika": 71.6,
+            "Manajemen Bisnis Pariwisata": 71.1,
+            "Administrasi Bisnis": 70.5,
+            "Teknik Sipil": 70.0,
+            "Bahasa Inggris": 69.4,
+            "Teknologi Pangan": 68.9,
+            "Desain Interior": 68.3,
+            "Teknik Elektro": 67.8
+          }
+        },
+        { 
+          name: "Politeknik Manufaktur Negeri Bandung", 
+          type: "Politeknik", 
+          cutoff: 69, 
+          popular: ["Teknik"], 
+          prodi: {
+            "Teknik Mesin": 74.3,
+            "Teknik Manufaktur": 73.7,
+            "Teknik Otomasi": 73.1,
+            "Teknik Perancangan Manufaktur": 72.6,
+            "Teknik Produksi": 72.0,
+            "Teknik Industri": 71.5,
+            "Teknik Maintenance": 70.9,
+            "Teknik Otomasi Industri": 70.4,
+            "Mekatronika": 69.8,
+            "Teknik Pengelasan": 69.3
+          }
+        },
+        { 
+          name: "Politeknik Negeri Medan", 
+          type: "Politeknik", 
+          cutoff: 67, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 72.5,
+            "Teknik Elektro": 71.6,
+            "Akuntansi": 71.0,
+            "Teknik Mesin": 70.4,
+            "Administrasi Bisnis": 69.9,
+            "Teknik Sipil": 69.3,
+            "Akuntansi Manajemen": 68.8,
+            "Teknik Kimia": 68.2,
+            "Bahasa Inggris": 67.7,
+            "Teknologi Informasi": 67.1
+          }
+        },
+        { 
+          name: "Politeknik Negeri Padang", 
+          type: "Politeknik", 
+          cutoff: 66, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 71.8,
+            "Teknik Elektro": 70.9,
+            "Akuntansi": 70.3,
+            "Teknik Sipil": 69.7,
+            "Teknik Mesin": 69.2,
+            "Administrasi Bisnis": 68.6,
+            "Akuntansi Manajemen": 68.1,
+            "Teknik Kimia": 67.5,
+            "Bahasa Inggris": 67.0,
+            "Teknologi Informasi": 66.4
+          }
+        },
+        { 
+          name: "Politeknik Negeri Batam", 
+          type: "Politeknik", 
+          cutoff: 68, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 73.3,
+            "Teknik Elektro": 72.4,
+            "Akuntansi": 71.8,
+            "Teknik Mesin": 71.2,
+            "Administrasi Bisnis": 70.7,
+            "Teknik Multimedia": 70.1,
+            "Akuntansi Manajemen": 69.6,
+            "Teknik Robotika": 69.0,
+            "Bahasa Inggris": 68.5,
+            "Teknologi Informasi": 67.9
+          }
+        },
+        { 
+          name: "Politeknik Negeri Ujung Pandang", 
+          type: "Politeknik", 
+          cutoff: 66, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 71.6,
+            "Teknik Sipil": 70.7,
+            "Akuntansi": 70.1,
+            "Teknik Elektro": 69.5,
+            "Administrasi Bisnis": 69.0,
+            "Teknik Mesin": 68.4,
+            "Akuntansi Manajemen": 67.9,
+            "Arsitektur": 67.3,
+            "Bahasa Inggris": 66.8,
+            "Teknologi Informasi": 66.2
+          }
+        },
+        { 
+          name: "Politeknik Negeri Balikpapan", 
+          type: "Politeknik", 
+          cutoff: 65, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 70.8,
+            "Teknik Mesin": 69.9,
+            "Akuntansi": 69.3,
+            "Teknik Elektro": 68.7,
+            "Administrasi Bisnis": 68.2,
+            "Teknik Sipil": 67.6,
+            "Akuntansi Manajemen": 67.1,
+            "Teknik Kimia": 66.5,
+            "Bahasa Inggris": 66.0,
+            "Teknologi Informasi": 65.4
+          }
+        },
+        { 
+          name: "Politeknik Negeri Samarinda", 
+          type: "Politeknik", 
+          cutoff: 65, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 70.6,
+            "Teknik Sipil": 69.7,
+            "Akuntansi": 69.1,
+            "Teknik Elektro": 68.5,
+            "Administrasi Bisnis": 68.0,
+            "Teknik Mesin": 67.4,
+            "Akuntansi Manajemen": 66.9,
+            "Arsitektur": 66.3,
+            "Bahasa Inggris": 65.8,
+            "Teknologi Informasi": 65.2
+          }
+        },
+        { 
+          name: "Politeknik Negeri Banjarmasin", 
+          type: "Politeknik", 
+          cutoff: 64, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 69.8,
+            "Teknik Sipil": 68.9,
+            "Akuntansi": 68.3,
+            "Teknik Elektro": 67.7,
+            "Administrasi Bisnis": 67.2,
+            "Teknik Mesin": 66.6,
+            "Akuntansi Manajemen": 66.1,
+            "Arsitektur": 65.5,
+            "Bahasa Inggris": 65.0,
+            "Teknologi Informasi": 64.4
+          }
+        },
+        { 
+          name: "Politeknik Negeri Pontianak", 
+          type: "Politeknik", 
+          cutoff: 64, 
+          popular: ["Teknik", "Pertanian"], 
+          prodi: {
+            "Teknik Informatika": 69.6,
+            "Teknologi Pertanian": 68.7,
+            "Teknik Elektro": 68.1,
+            "Teknik Mesin": 67.5,
+            "Akuntansi": 67.0,
+            "Teknologi Pangan": 66.4,
+            "Administrasi Bisnis": 65.9,
+            "Teknik Sipil": 65.3,
+            "Bahasa Inggris": 64.8,
+            "Teknologi Informasi": 64.2
+          }
+        },
+        { 
+          name: "Politeknik Negeri Lampung", 
+          type: "Politeknik", 
+          cutoff: 65, 
+          popular: ["Teknik", "Bisnis", "Pertanian"], 
+          prodi: {
+            "Teknik Informatika": 70.4,
+            "Akuntansi": 69.5,
+            "Teknologi Pertanian": 68.9,
+            "Teknik Elektro": 68.3,
+            "Administrasi Bisnis": 67.8,
+            "Teknik Mesin": 67.2,
+            "Teknologi Pangan": 66.7,
+            "Akuntansi Manajemen": 66.1,
+            "Teknik Sipil": 65.6,
+            "Bahasa Inggris": 65.0
+          }
+        },
+        { 
+          name: "Politeknik Negeri Jember", 
+          type: "Politeknik", 
+          cutoff: 65, 
+          popular: ["Teknik", "Pertanian"], 
+          prodi: {
+            "Teknik Informatika": 70.2,
+            "Teknologi Pertanian": 69.3,
+            "Teknik Energi": 68.7,
+            "Teknik Elektro": 68.1,
+            "Teknologi Pangan": 67.6,
+            "Akuntansi": 67.0,
+            "Teknik Mesin": 66.5,
+            "Administrasi Bisnis": 65.9,
+            "Teknik Sipil": 65.4,
+            "Bahasa Inggris": 64.8
+          }
+        },
+        { 
+          name: "Politeknik Negeri Banyuwangi", 
+          type: "Politeknik", 
+          cutoff: 63, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 68.5,
+            "Bisnis Digital": 67.6,
+            "Teknik Elektro": 67.0,
+            "Akuntansi": 66.4,
+            "Administrasi Bisnis": 65.9,
+            "Teknik Mesin": 65.3,
+            "Manajemen Bisnis": 64.8,
+            "Teknologi Informasi": 64.2,
+            "Bahasa Inggris": 63.7,
+            "Desain Grafis": 63.1
+          }
+        },
+        { 
+          name: "Politeknik Negeri Cilacap", 
+          type: "Politeknik", 
+          cutoff: 63, 
+          popular: ["Teknik"], 
+          prodi: {
+            "Teknik Informatika": 68.3,
+            "Teknik Mesin": 67.4,
+            "Teknik Elektro": 66.8,
+            "Teknik Otomasi": 66.2,
+            "Teknik Industri": 65.7,
+            "Teknik Kimia": 65.1,
+            "Teknologi Informasi": 64.6,
+            "Teknik Produksi": 64.0,
+            "Mekatronika": 63.5,
+            "Teknik Maintenance": 62.9
+          }
+        },
+        { 
+          name: "Universitas Negeri Padang", 
+          type: "PTN", 
+          cutoff: 71, 
+          popular: ["Pendidikan", "Teknik", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Matematika": 76.8,
+            "Teknik Informatika": 76.2,
+            "Akuntansi": 75.6,
+            "Matematika": 75.1,
+            "Pendidikan Bahasa Inggris": 74.5,
+            "Manajemen": 74.0,
+            "Teknik Elektro": 73.4,
+            "Pendidikan Ekonomi": 72.9,
+            "Pendidikan IPA": 72.3,
+            "Ilmu Komunikasi": 71.8
+          }
+        },
+        { 
+          name: "Universitas Negeri Makassar", 
+          type: "PTN", 
+          cutoff: 71, 
+          popular: ["Pendidikan", "Teknik", "MIPA", "Ekonomi"], 
+          prodi: {
+            "Pendidikan Matematika": 76.6,
+            "Teknik Informatika": 76.0,
+            "Akuntansi": 75.4,
+            "Matematika": 74.9,
+            "Pendidikan Bahasa Inggris": 74.3,
+            "Manajemen": 73.8,
+            "Teknik Elektro": 73.2,
+            "Pendidikan Fisika": 72.7,
+            "Pendidikan Ekonomi": 72.1,
+            "Ilmu Komunikasi": 71.6
+          }
+        },
+        { 
+          name: "Universitas Negeri Medan", 
+          type: "PTN", 
+          cutoff: 71, 
+          popular: ["Pendidikan", "Teknik", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Matematika": 76.4,
+            "Teknik Informatika": 75.8,
+            "Akuntansi": 75.2,
+            "Matematika": 74.7,
+            "Pendidikan Bahasa Inggris": 74.1,
+            "Manajemen": 73.6,
+            "Teknik Elektro": 73.0,
+            "Pendidikan IPA": 72.5,
+            "Pendidikan Ekonomi": 71.9,
+            "Teknik Sipil": 71.4
+          }
+        },
+        { 
+          name: "Universitas Halu Oleo", 
+          type: "PTN", 
+          cutoff: 66, 
+          popular: ["Teknik", "Ekonomi", "Pertanian", "MIPA"], 
+          prodi: {
+            "Teknik Informatika": 71.8,
+            "Manajemen": 71.2,
+            "Akuntansi": 70.6,
+            "Agribisnis": 70.1,
+            "Matematika": 69.5,
+            "Teknik Sipil": 69.0,
+            "Ilmu Hukum": 68.4,
+            "Ekonomi Pembangunan": 67.9,
+            "Farmasi": 67.3,
+            "Teknologi Hasil Pertanian": 66.8
+          }
+        },
+        { 
+          name: "Universitas Khairun", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["MIPA", "Pertanian", "Teknik", "Ekonomi"], 
+          prodi: {
+            "Matematika": 69.8,
+            "Agribisnis": 69.2,
+            "Teknik Informatika": 68.6,
+            "Manajemen": 68.1,
+            "Akuntansi": 67.5,
+            "Teknologi Hasil Perikanan": 67.0,
+            "Ilmu Kelautan": 66.4,
+            "Ekonomi Pembangunan": 65.9,
+            "Perikanan": 65.3,
+            "Biologi": 64.8
+          }
+        },
+        { 
+          name: "Universitas Gorontalo", 
+          type: "PTN", 
+          cutoff: 65, 
+          popular: ["Pertanian", "Ekonomi", "MIPA", "Teknik"], 
+          prodi: {
+            "Agribisnis": 70.6,
+            "Manajemen": 70.0,
+            "Teknik Informatika": 69.4,
+            "Akuntansi": 68.9,
+            "Matematika": 68.3,
+            "Teknologi Hasil Pertanian": 67.8,
+            "Ekonomi Pembangunan": 67.2,
+            "Perikanan": 66.7,
+            "Ilmu Hukum": 66.1,
+            "Biologi": 65.6
+          }
+        },
+        { 
+          name: "Universitas Bangka Belitung", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["Teknik", "Ekonomi", "MIPA", "Pertanian"], 
+          prodi: {
+            "Teknik Informatika": 69.6,
+            "Manajemen": 69.0,
+            "Akuntansi": 68.4,
+            "Matematika": 67.9,
+            "Teknik Sipil": 67.3,
+            "Agribisnis": 66.8,
+            "Ekonomi Pembangunan": 66.2,
+            "Ilmu Kelautan": 65.7,
+            "Teknologi Hasil Perikanan": 65.1,
+            "Biologi": 64.6
+          }
+        },
+        { 
+          name: "Universitas Sulawesi Barat", 
+          type: "PTN", 
+          cutoff: 63, 
+          popular: ["Pertanian", "Ekonomi", "MIPA", "Teknik"], 
+          prodi: {
+            "Agribisnis": 68.8,
+            "Manajemen": 68.2,
+            "Akuntansi": 67.6,
+            "Matematika": 67.1,
+            "Teknologi Hasil Pertanian": 66.5,
+            "Ekonomi Pembangunan": 66.0,
+            "Peternakan": 65.4,
+            "Ilmu Hukum": 64.9,
+            "Biologi": 64.3,
+            "Perikanan": 63.8
+          }
+        },
+        { 
+          name: "Universitas Negeri Gorontalo", 
+          type: "PTN", 
+          cutoff: 67, 
+          popular: ["Pendidikan", "MIPA", "Ekonomi", "Pertanian"], 
+          prodi: {
+            "Pendidikan Matematika": 72.5,
+            "Matematika": 71.9,
+            "Pendidikan Bahasa Inggris": 71.3,
+            "Akuntansi": 70.8,
+            "Pendidikan IPA": 70.2,
+            "Manajemen": 69.7,
+            "Agribisnis": 69.1,
+            "Pendidikan Ekonomi": 68.6,
+            "Biologi": 68.0,
+            "Teknologi Hasil Perikanan": 67.5
+          }
+        },
+        { 
+          name: "Politeknik Kesehatan Kemenkes Jakarta I", 
+          type: "Politeknik", 
+          cutoff: 70, 
+          popular: ["Kesehatan"], 
+          prodi: {
+            "Keperawatan": 75.8,
+            "Kebidanan": 74.9,
+            "Gizi": 74.3,
+            "Kesehatan Lingkungan": 73.7,
+            "Analis Kesehatan": 73.2,
+            "Farmasi": 72.6,
+            "Radiologi": 72.1,
+            "Fisioterapi": 71.5,
+            "Rekam Medis": 71.0,
+            "Sanitasi": 70.4
+          }
+        },
+        { 
+          name: "Politeknik Kesehatan Kemenkes Surabaya", 
+          type: "Politeknik", 
+          cutoff: 69, 
+          popular: ["Kesehatan"], 
+          prodi: {
+            "Keperawatan": 74.8,
+            "Kebidanan": 73.9,
+            "Gizi": 73.3,
+            "Analis Kesehatan": 72.7,
+            "Farmasi": 72.2,
+            "Kesehatan Lingkungan": 71.6,
+            "Radiologi": 71.1,
+            "Fisioterapi": 70.5,
+            "Rekam Medis": 70.0,
+            "Sanitasi": 69.4
+          }
+        },
+        { 
+          name: "Politeknik Kesehatan Kemenkes Bandung", 
+          type: "Politeknik", 
+          cutoff: 69, 
+          popular: ["Kesehatan"], 
+          prodi: {
+            "Keperawatan": 74.6,
+            "Kebidanan": 73.7,
+            "Gizi": 73.1,
+            "Analis Kesehatan": 72.5,
+            "Farmasi": 72.0,
+            "Kesehatan Lingkungan": 71.4,
+            "Radiologi": 70.9,
+            "Fisioterapi": 70.3,
+            "Rekam Medis": 69.8,
+            "Sanitasi": 69.2
+          }
+        },
+        { 
+          name: "Politeknik Negeri Ambon", 
+          type: "Politeknik", 
+          cutoff: 64, 
+          popular: ["Teknik", "Pertanian", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 69.5,
+            "Budidaya Perikanan": 68.6,
+            "Manajemen Bisnis": 68.0,
+            "Teknik Mesin": 67.4,
+            "Teknologi Hasil Perikanan": 66.9,
+            "Teknik Sipil": 66.3,
+            "Akuntansi": 65.8,
+            "Teknik Elektro": 65.2,
+            "Administrasi Bisnis": 64.7,
+            "Bahasa Inggris": 64.1
+          }
+        },
+        { 
+          name: "Politeknik Negeri Kupang", 
+          type: "Politeknik", 
+          cutoff: 63, 
+          popular: ["Pertanian", "Teknik", "Bisnis"], 
+          prodi: {
+            "Teknologi Pertanian": 68.8,
+            "Teknik Informatika": 68.2,
+            "Peternakan": 67.6,
+            "Manajemen Bisnis": 67.1,
+            "Teknik Sipil": 66.5,
+            "Akuntansi": 66.0,
+            "Teknik Elektro": 65.4,
+            "Teknologi Pangan": 64.9,
+            "Administrasi Bisnis": 64.3,
+            "Bahasa Inggris": 63.8
+          }
+        },
+        { 
+          name: "Politeknik Negeri Ketapang", 
+          type: "Politeknik", 
+          cutoff: 62, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 67.5,
+            "Teknik Elektro": 66.6,
+            "Manajemen Bisnis": 66.0,
+            "Akuntansi": 65.4,
+            "Teknik Sipil": 64.9,
+            "Administrasi Bisnis": 64.3,
+            "Teknik Mesin": 63.8,
+            "Teknologi Informasi": 63.2,
+            "Bahasa Inggris": 62.7,
+            "Teknik Industri": 62.1
+          }
+        },
+        { 
+          name: "Politeknik Negeri Fakfak", 
+          type: "Politeknik", 
+          cutoff: 61, 
+          popular: ["Teknik", "Pertanian"], 
+          prodi: {
+            "Teknik Informatika": 66.8,
+            "Budidaya Perikanan": 65.9,
+            "Teknik Sipil": 65.3,
+            "Teknologi Hasil Perikanan": 64.7,
+            "Manajemen Bisnis": 64.2,
+            "Akuntansi": 63.6,
+            "Teknik Elektro": 63.1,
+            "Peternakan": 62.5,
+            "Administrasi Bisnis": 62.0,
+            "Teknologi Pangan": 61.4
+          }
+        },
+        { 
+          name: "Politeknik Negeri Madiun", 
+          type: "Politeknik", 
+          cutoff: 66, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 71.3,
+            "Teknik Elektro": 70.4,
+            "Akuntansi": 69.8,
+            "Teknik Mesin": 69.2,
+            "Administrasi Bisnis": 68.7,
+            "Teknik Sipil": 68.1,
+            "Manajemen Bisnis": 67.6,
+            "Teknologi Informasi": 67.0,
+            "Teknik Industri": 66.5,
+            "Bahasa Inggris": 65.9
+          }
+        },
+        { 
+          name: "Politeknik Negeri Subang", 
+          type: "Politeknik", 
+          cutoff: 64, 
+          popular: ["Pertanian", "Teknik", "Bisnis"], 
+          prodi: {
+            "Agribisnis": 69.5,
+            "Teknologi Pertanian": 68.9,
+            "Teknik Informatika": 68.3,
+            "Manajemen Bisnis": 67.8,
+            "Teknologi Pangan": 67.2,
+            "Akuntansi": 66.7,
+            "Peternakan": 66.1,
+            "Administrasi Bisnis": 65.6,
+            "Teknik Sipil": 65.0,
+            "Bahasa Inggris": 64.5
+          }
+        },
+        { 
+          name: "Politeknik Negeri Tanah Laut", 
+          type: "Politeknik", 
+          cutoff: 62, 
+          popular: ["Teknik", "Bisnis"], 
+          prodi: {
+            "Teknik Informatika": 67.8,
+            "Teknik Sipil": 66.9,
+            "Manajemen Bisnis": 66.3,
+            "Akuntansi": 65.7,
+            "Teknik Elektro": 65.2,
+            "Administrasi Bisnis": 64.6,
+            "Teknik Mesin": 64.1,
+            "Teknologi Informasi": 63.5,
+            "Teknik Industri": 63.0,
+            "Bahasa Inggris": 62.4
+          }
+        },
+        { 
+          name: "Politeknik Negeri Sambas", 
+          type: "Politeknik", 
+          cutoff: 62, 
+          popular: ["Pertanian", "Teknik"], 
+          prodi: {
+            "Agribisnis": 67.6,
+            "Teknologi Pertanian": 66.7,
+            "Teknik Informatika": 66.1,
+            "Teknologi Pangan": 65.5,
+            "Manajemen Bisnis": 65.0,
+            "Peternakan": 64.4,
+            "Akuntansi": 63.9,
+            "Teknik Sipil": 63.3,
+            "Administrasi Bisnis": 62.8,
+            "Teknik Elektro": 62.2
+          }
+        },
+        { 
+          name: "Politeknik Pertanian Negeri Samarinda", 
+          type: "Politeknik", 
+          cutoff: 64, 
+          popular: ["Pertanian"], 
+          prodi: {
+            "Agribisnis": 69.3,
+            "Teknologi Pertanian": 68.7,
+            "Teknologi Pangan": 68.1,
+            "Peternakan": 67.6,
+            "Kehutanan": 67.0,
+            "Budidaya Tanaman Perkebunan": 66.5,
+            "Teknologi Hasil Pertanian": 65.9,
+            "Teknologi Hasil Hutan": 65.4,
+            "Proteksi Tanaman": 64.8,
+            "Ilmu Tanah": 64.3
+          }
+        },
+        { 
+          name: "Politeknik Pertanian Negeri Payakumbuh", 
+          type: "Politeknik", 
+          cutoff: 63, 
+          popular: ["Pertanian"], 
+          prodi: {
+            "Agribisnis": 68.5,
+            "Teknologi Pertanian": 67.9,
+            "Teknologi Pangan": 67.3,
+            "Peternakan": 66.8,
+            "Teknologi Hasil Pertanian": 66.2,
+            "Budidaya Tanaman Perkebunan": 65.7,
+            "Proteksi Tanaman": 65.1,
+            "Ilmu Tanah": 64.6,
+            "Kehutanan": 64.0,
+            "Arsitektur Lanskap": 63.5
+          }
+        },
+        { 
+          name: "Politeknik Pembangunan Pertanian Bogor", 
+          type: "Politeknik", 
+          cutoff: 68, 
+          popular: ["Pertanian"], 
+          prodi: {
+            "Penyuluhan Pertanian": 73.8,
+            "Agribisnis": 73.2,
+            "Teknologi Pertanian": 72.6,
+            "Manajemen Agribisnis": 72.1,
+            "Teknologi Pangan": 71.5,
+            "Peternakan": 71.0,
+            "Teknologi Hasil Pertanian": 70.4,
+            "Budidaya Tanaman": 69.9,
+            "Proteksi Tanaman": 69.3,
+            "Ilmu Tanah": 68.8
+          }
+        },
+        { 
+          name: "Politeknik Pembangunan Pertanian Yogyakarta", 
+          type: "Politeknik", 
+          cutoff: 67, 
+          popular: ["Pertanian"], 
+          prodi: {
+            "Penyuluhan Pertanian": 72.8,
+            "Agribisnis": 72.2,
+            "Teknologi Pertanian": 71.6,
+            "Manajemen Agribisnis": 71.1,
+            "Teknologi Pangan": 70.5,
+            "Peternakan": 70.0,
+            "Teknologi Hasil Pertanian": 69.4,
+            "Budidaya Tanaman": 68.9,
+            "Proteksi Tanaman": 68.3,
+            "Ilmu Tanah": 67.8
+          }
+        },
+        { 
+          name: "Politeknik Kelautan dan Perikanan Dumai", 
+          type: "Politeknik", 
+          cutoff: 63, 
+          popular: ["Perikanan"], 
+          prodi: {
+            "Budidaya Perikanan": 68.6,
+            "Teknologi Hasil Perikanan": 68.0,
+            "Teknologi Penangkapan Ikan": 67.4,
+            "Mesin Perikanan": 66.9,
+            "Pengolahan Hasil Perikanan": 66.3,
+            "Perikanan Tangkap": 65.8,
+            "Nautika Perikanan": 65.2,
+            "Manajemen Sumberdaya Perairan": 64.7,
+            "Ilmu Kelautan": 64.1,
+            "Budidaya Rumput Laut": 63.6
+          }
+        },
+        { 
+          name: "Politeknik Kelautan dan Perikanan Sidoarjo", 
+          type: "Politeknik", 
+          cutoff: 64, 
+          popular: ["Perikanan"], 
+          prodi: {
+            "Budidaya Perikanan": 69.5,
+            "Teknologi Hasil Perikanan": 68.9,
+            "Teknologi Penangkapan Ikan": 68.3,
+            "Pengolahan Hasil Perikanan": 67.8,
+            "Mesin Perikanan": 67.2,
+            "Perikanan Tangkap": 66.7,
+            "Nautika Perikanan": 66.1,
+            "Manajemen Sumberdaya Perairan": 65.6,
+            "Ilmu Kelautan": 65.0,
+            "Budidaya Rumput Laut": 64.5
+          }
+        },
+        { 
+          name: "Politeknik AKA Bogor", 
+          type: "Politeknik", 
+          cutoff: 67, 
+          popular: ["Kimia", "Teknik"], 
+          prodi: {
+            "Analis Kimia": 72.5,
+            "Kimia Industri": 71.9,
+            "Teknologi Kimia": 71.3,
+            "Analisis Farmasi": 70.8,
+            "Teknologi Laboratorium Medik": 70.2,
+            "Kimia Tekstil": 69.7,
+            "Teknologi Pengolahan Limbah": 69.1,
+            "Instrumentasi": 68.6,
+            "Teknik Kimia": 68.0,
+            "Kimia Pangan": 67.5
+          }
+        },
+        { 
+          name: "Politeknik Perkapalan Negeri Surabaya", 
+          type: "Politeknik", 
+          cutoff: 70, 
+          popular: ["Teknik"], 
+          prodi: {
+            "Teknik Perkapalan": 76.2,
+            "Teknik Permesinan Kapal": 75.6,
+            "Teknik Kelistrikan Kapal": 75.1,
+            "Desain dan Manufaktur": 74.5,
+            "Teknik Bangunan Kapal": 74.0,
+            "Marine Engineering": 73.4,
+            "Teknik Pengelasan": 72.9,
+            "Manajemen Bisnis Maritim": 72.3,
+            "Teknik Instalasi Permesinan Kapal": 71.8,
+            "Konstruksi Kapal": 71.2
+          }
+        },
+        { 
+          name: "UIN Syarif Hidayatullah Jakarta", 
+          type: "PTN", 
+          cutoff: 76, 
+          popular: ["Agama Islam", "Ilmu Sosial", "Ekonomi", "MIPA", "Psikologi"], 
+          prodi: {
+            "Pendidikan Agama Islam": 81.5,
+            "Ilmu Al-Quran dan Tafsir": 80.9,
+            "Hukum Keluarga Islam (Ahwal Syakhshiyyah)": 80.8,
+            "Ekonomi Syariah": 80.2,
+            "Manajemen": 79.6,
+            "Akuntansi": 79.1,
+            "Perbankan Syariah": 78.8,
+            "Psikologi": 78.5,
+            "Ilmu Hukum": 78.0,
+            "Ilmu Politik": 77.4,
+            "Hubungan Internasional": 77.2,
+            "Ilmu Komunikasi": 77.0,
+            "Matematika": 76.9,
+            "Biologi": 76.3,
+            "Farmasi": 76.8,
+            "Kesehatan Masyarakat": 76.1,
+            "Sistem Informasi": 76.5,
+            "Ilmu Hadis": 79.8,
+            "Pendidikan Bahasa Arab": 78.6,
+            "Bimbingan Konseling Islam": 77.8
+          }
+        },
+        { 
+          name: "UIN Sunan Kalijaga Yogyakarta", 
+          type: "PTN", 
+          cutoff: 75, 
+          popular: ["Agama Islam", "Ilmu Sosial", "Ekonomi", "Sains"], 
+          prodi: {
+            "Pendidikan Agama Islam": 80.8,
+            "Ilmu Al-Quran dan Tafsir": 80.3,
+            "Hukum Keluarga Islam (Ahwal Syakhshiyyah)": 80.1,
+            "Ekonomi Syariah": 79.5,
+            "Manajemen Dakwah": 79.2,
+            "Manajemen": 78.9,
+            "Akuntansi Syariah": 78.4,
+            "Perbankan Syariah": 78.1,
+            "Psikologi": 77.3,
+            "Ilmu Komunikasi": 76.7,
+            "Sosiologi": 76.5,
+            "Ilmu Hukum": 76.9,
+            "Matematika": 76.2,
+            "Biologi": 75.6,
+            "Kimia": 75.4,
+            "Fisika": 75.2,
+            "Teknik Informatika": 77.8,
+            "Ilmu Hadis": 79.8,
+            "Aqidah dan Filsafat Islam": 78.5,
+            "Sejarah Peradaban Islam": 77.6,
+            "Pendidikan Bahasa Arab": 77.9,
+            "Bahasa dan Sastra Arab": 77.4,
+            "Ilmu Perpustakaan": 76.0
+          }
+        },
+        { 
+          name: "UIN Maulana Malik Ibrahim Malang", 
+          type: "PTN", 
+          cutoff: 74, 
+          popular: ["Agama Islam", "Ekonomi", "Psikologi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 79.8,
+            "Ilmu Al-Quran dan Tafsir": 79.3,
+            "Hukum Keluarga Islam (Ahwal Syakhshiyyah)": 79.1,
+            "Pendidikan Guru Madrasah Ibtidaiyah": 78.8,
+            "Ekonomi Syariah": 78.5,
+            "Manajemen": 77.9,
+            "Akuntansi": 77.4,
+            "Perbankan Syariah": 77.2,
+            "Psikologi": 76.8,
+            "Tadris Matematika": 76.3,
+            "Tadris Bahasa Inggris": 76.5,
+            "Tadris Bahasa Arab": 76.1,
+            "Tadris Biologi": 75.9,
+            "Tadris Fisika": 75.6,
+            "Tadris Kimia": 75.4,
+            "Biologi": 75.7,
+            "Matematika": 74.6,
+            "Kimia": 74.4,
+            "Fisika": 74.2,
+            "Teknik Informatika": 76.9,
+            "Teknik Arsitektur": 76.0,
+            "Farmasi": 76.6,
+            "Ilmu Keperawatan": 75.8,
+            "Sastra Inggris": 75.5,
+            "Bahasa dan Sastra Arab": 75.3
+          }
+        },
+        { 
+          name: "UIN Sunan Ampel Surabaya", 
+          type: "PTN", 
+          cutoff: 73, 
+          popular: ["Agama Islam", "Ekonomi", "Ilmu Sosial", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 78.5,
+            "Ilmu Al-Quran dan Tafsir": 78.0,
+            "Hukum Keluarga Islam (Ahwal Syakhshiyyah)": 77.8,
+            "Pendidikan Guru Madrasah Ibtidaiyah": 77.5,
+            "Ekonomi Syariah": 77.2,
+            "Manajemen": 76.6,
+            "Akuntansi": 76.1,
+            "Perbankan Syariah": 75.9,
+            "Psikologi": 75.5,
+            "Ilmu Komunikasi": 75.0,
+            "Ilmu Politik": 74.8,
+            "Sosiologi": 74.6,
+            "Matematika": 74.4,
+            "Biologi": 73.3,
+            "Tadris Matematika": 74.7,
+            "Tadris Bahasa Inggris": 73.9,
+            "Tadris Bahasa Arab": 73.6,
+            "Tadris IPA": 73.4,
+            "Sistem Informasi": 75.2,
+            "Ilmu Hadis": 77.6,
+            "Aqidah dan Filsafat Islam": 76.8,
+            "Sejarah Peradaban Islam": 75.8,
+            "Bahasa dan Sastra Arab": 74.9,
+            "Sastra Inggris": 74.1
+          }
+        },
+        { 
+          name: "UIN Walisongo Semarang", 
+          type: "PTN", 
+          cutoff: 72, 
+          popular: ["Agama Islam", "Ekonomi", "Ilmu Sosial", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 77.8,
+            "Ilmu Al-Quran dan Tafsir": 77.3,
+            "Hukum Keluarga Islam (Ahwal Syakhshiyyah)": 77.1,
+            "Pendidikan Guru Madrasah Ibtidaiyah": 76.8,
+            "Ekonomi Syariah": 76.5,
+            "Manajemen": 75.9,
+            "Akuntansi": 75.4,
+            "Perbankan Syariah": 75.2,
+            "Ilmu Komunikasi": 72.6,
+            "Psikologi": 74.9,
+            "Matematika": 74.3,
+            "Biologi": 73.2,
+            "Tadris Matematika": 74.6,
+            "Tadris Bahasa Inggris": 73.7,
+            "Tadris Bahasa Arab": 73.4,
+            "Tadris IPA": 73.0,
+            "Sistem Informasi": 74.8,
+            "Ilmu Hadis": 76.9,
+            "Tasawuf dan Psikoterapi": 75.6,
+            "Sejarah Peradaban Islam": 75.0,
+            "Bahasa dan Sastra Arab": 74.5,
+            "Hukum Ekonomi Syariah": 76.2
+          }
+        },
+        { 
+          name: "UIN Alauddin Makassar", 
+          type: "PTN", 
+          cutoff: 71, 
+          popular: ["Agama Islam", "Ekonomi", "Ilmu Sosial", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 76.8,
+            "Ilmu Al-Quran dan Tafsir": 76.3,
+            "Hukum Keluarga Islam (Ahwal Syakhshiyyah)": 76.1,
+            "Pendidikan Guru Madrasah Ibtidaiyah": 75.8,
+            "Ekonomi Syariah": 75.5,
+            "Manajemen": 74.9,
+            "Akuntansi": 74.4,
+            "Perbankan Syariah": 74.2,
+            "Ilmu Komunikasi": 73.8,
+            "Ilmu Politik": 73.5,
+            "Psikologi": 74.6,
+            "Matematika": 73.3,
+            "Biologi": 72.2,
+            "Fisika": 72.0,
+            "Kimia": 71.8,
+            "Tadris Matematika": 72.7,
+            "Tadris Bahasa Inggris": 72.4,
+            "Tadris Bahasa Arab": 72.1,
+            "Tadris Fisika": 71.9,
+            "Sistem Informasi": 73.9,
+            "Teknik Informatika": 74.1,
+            "Ilmu Hadis": 76.0,
+            "Sejarah Peradaban Islam": 74.7,
+            "Bahasa dan Sastra Arab": 73.6,
+            "Kesehatan Masyarakat": 73.2
+          }
+        },
+        { 
+          name: "UIN Raden Intan Lampung", 
+          type: "PTN", 
+          cutoff: 69, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA", "Ilmu Sosial"], 
+          prodi: {
+            "Pendidikan Agama Islam": 74.8,
+            "Hukum Keluarga Islam": 74.1,
+            "Ekonomi Syariah": 73.5,
+            "Manajemen": 72.9,
+            "Akuntansi": 72.4,
+            "Tadris Matematika": 71.8,
+            "Matematika": 71.3,
+            "Biologi": 70.7,
+            "Tadris Bahasa Inggris": 70.2,
+            "Ilmu Komunikasi": 69.6
+          }
+        },
+        { 
+          name: "UIN Sumatera Utara Medan", 
+          type: "PTN", 
+          cutoff: 70, 
+          popular: ["Agama Islam", "Ekonomi", "Ilmu Sosial", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 75.8,
+            "Hukum Keluarga Islam": 75.1,
+            "Ekonomi Syariah": 74.5,
+            "Manajemen": 73.9,
+            "Akuntansi": 73.4,
+            "Ilmu Komunikasi": 72.8,
+            "Matematika": 72.3,
+            "Tadris Bahasa Inggris": 71.7,
+            "Biologi": 71.2,
+            "Ilmu Al-Quran dan Tafsir": 70.6
+          }
+        },
+        { 
+          name: "UIN Imam Bonjol Padang", 
+          type: "PTN", 
+          cutoff: 69, 
+          popular: ["Agama Islam", "Ekonomi", "Ilmu Sosial"], 
+          prodi: {
+            "Pendidikan Agama Islam": 74.6,
+            "Hukum Keluarga Islam": 73.9,
+            "Ekonomi Syariah": 73.3,
+            "Manajemen": 72.7,
+            "Akuntansi": 72.2,
+            "Tadris Matematika": 71.6,
+            "Ilmu Komunikasi": 71.1,
+            "Tadris Bahasa Inggris": 70.5,
+            "Matematika": 70.0,
+            "Ilmu Al-Quran dan Tafsir": 69.4
+          }
+        },
+        { 
+          name: "UIN Raden Fatah Palembang", 
+          type: "PTN", 
+          cutoff: 69, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 74.5,
+            "Hukum Keluarga Islam": 73.8,
+            "Ekonomi Syariah": 73.2,
+            "Manajemen": 72.6,
+            "Akuntansi": 72.1,
+            "Matematika": 71.5,
+            "Tadris Matematika": 71.0,
+            "Biologi": 70.4,
+            "Tadris Bahasa Inggris": 69.9,
+            "Ilmu Al-Quran dan Tafsir": 69.3
+          }
+        },
+        { 
+          name: "UIN Sultan Syarif Kasim Riau", 
+          type: "PTN", 
+          cutoff: 69, 
+          popular: ["Agama Islam", "Ekonomi", "Teknik", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 74.4,
+            "Teknik Informatika": 73.8,
+            "Ekonomi Syariah": 73.2,
+            "Manajemen": 72.6,
+            "Akuntansi": 72.1,
+            "Hukum Keluarga Islam": 71.5,
+            "Matematika": 71.0,
+            "Tadris Matematika": 70.4,
+            "Teknik Elektro": 69.9,
+            "Biologi": 69.3
+          }
+        },
+        { 
+          name: "UIN Ar-Raniry Banda Aceh", 
+          type: "PTN", 
+          cutoff: 68, 
+          popular: ["Agama Islam", "Ekonomi", "Ilmu Sosial"], 
+          prodi: {
+            "Pendidikan Agama Islam": 73.8,
+            "Hukum Keluarga Islam": 73.1,
+            "Ekonomi Syariah": 72.5,
+            "Manajemen": 71.9,
+            "Akuntansi": 71.4,
+            "Ilmu Al-Quran dan Tafsir": 70.8,
+            "Tadris Bahasa Inggris": 70.3,
+            "Matematika": 69.7,
+            "Ilmu Komunikasi": 69.2,
+            "Tadris Matematika": 68.6
+          }
+        },
+        { 
+          name: "UIN Sulthan Thaha Saifuddin Jambi", 
+          type: "PTN", 
+          cutoff: 67, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 72.8,
+            "Ekonomi Syariah": 72.1,
+            "Hukum Keluarga Islam": 71.5,
+            "Manajemen": 70.9,
+            "Akuntansi": 70.4,
+            "Tadris Matematika": 69.8,
+            "Matematika": 69.3,
+            "Tadris Bahasa Inggris": 68.7,
+            "Biologi": 68.2,
+            "Ilmu Al-Quran dan Tafsir": 67.6
+          }
+        },
+        { 
+          name: "UIN Antasari Banjarmasin", 
+          type: "PTN", 
+          cutoff: 68, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 73.6,
+            "Hukum Keluarga Islam": 72.9,
+            "Ekonomi Syariah": 72.3,
+            "Manajemen": 71.7,
+            "Akuntansi": 71.2,
+            "Tadris Matematika": 70.6,
+            "Matematika": 70.1,
+            "Tadris Bahasa Inggris": 69.5,
+            "Biologi": 69.0,
+            "Ilmu Al-Quran dan Tafsir": 68.4
+          }
+        },
+        { 
+          name: "UIN Mataram", 
+          type: "PTN", 
+          cutoff: 67, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 72.6,
+            "Hukum Keluarga Islam": 71.9,
+            "Ekonomi Syariah": 71.3,
+            "Manajemen": 70.7,
+            "Akuntansi": 70.2,
+            "Tadris Matematika": 69.6,
+            "Matematika": 69.1,
+            "Tadris Bahasa Inggris": 68.5,
+            "Biologi": 68.0,
+            "Ilmu Al-Quran dan Tafsir": 67.4
+          }
+        },
+        { 
+          name: "Universitas Trunojoyo Madura", 
+          type: "PTN", 
+          cutoff: 68, 
+          popular: ["Teknik", "Ekonomi", "MIPA", "Pertanian"], 
+          prodi: {
+            "Teknik Informatika": 73.5,
+            "Akuntansi": 72.9,
+            "Manajemen": 72.3,
+            "Teknik Elektro": 71.8,
+            "Matematika": 71.2,
+            "Agribisnis": 70.7,
+            "Teknik Sipil": 70.1,
+            "Ekonomi Pembangunan": 69.6,
+            "Ilmu Hukum": 69.0,
+            "Ilmu Kelautan": 68.5
+          }
+        },
+        { 
+          name: "Universitas Maritim Raja Ali Haji", 
+          type: "PTN", 
+          cutoff: 67, 
+          popular: ["Teknik", "Ekonomi", "MIPA", "Ilmu Kelautan"], 
+          prodi: {
+            "Teknik Informatika": 72.8,
+            "Teknik Perkapalan": 72.2,
+            "Manajemen": 71.6,
+            "Akuntansi": 71.1,
+            "Ilmu Kelautan": 70.5,
+            "Matematika": 70.0,
+            "Teknik Elektro": 69.4,
+            "Ekonomi Pembangunan": 68.9,
+            "Budidaya Perikanan": 68.3,
+            "Ilmu Hukum": 67.8
+          }
+        },
+        { 
+          name: "Universitas Teuku Umar", 
+          type: "PTN", 
+          cutoff: 66, 
+          popular: ["Pertanian", "Ekonomi", "MIPA", "Teknik"], 
+          prodi: {
+            "Agribisnis": 71.5,
+            "Manajemen": 70.9,
+            "Akuntansi": 70.3,
+            "Teknik Informatika": 69.8,
+            "Matematika": 69.2,
+            "Teknologi Hasil Pertanian": 68.7,
+            "Ekonomi Pembangunan": 68.1,
+            "Perikanan": 67.6,
+            "Ilmu Hukum": 67.0,
+            "Biologi": 66.5
+          }
+        },
+        { 
+          name: "Universitas Samudra", 
+          type: "PTN", 
+          cutoff: 65, 
+          popular: ["Pertanian", "Ekonomi", "Teknik", "MIPA"], 
+          prodi: {
+            "Agribisnis": 70.8,
+            "Manajemen": 70.2,
+            "Teknik Informatika": 69.6,
+            "Akuntansi": 69.1,
+            "Teknologi Hasil Pertanian": 68.5,
+            "Matematika": 68.0,
+            "Teknik Sipil": 67.4,
+            "Ekonomi Pembangunan": 66.9,
+            "Perikanan": 66.3,
+            "Ilmu Hukum": 65.8
+          }
+        },
+        { 
+          name: "Universitas Borneo Tarakan", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["Pertanian", "Ekonomi", "MIPA", "Teknik"], 
+          prodi: {
+            "Agribisnis": 69.5,
+            "Manajemen": 68.9,
+            "Akuntansi": 68.3,
+            "Budidaya Perikanan": 67.8,
+            "Matematika": 67.2,
+            "Teknologi Hasil Perikanan": 66.7,
+            "Ekonomi Pembangunan": 66.1,
+            "Teknik Sipil": 65.6,
+            "Ilmu Kelautan": 65.0,
+            "Biologi": 64.5
+          }
+        },
+        { 
+          name: "Universitas Musamus Merauke", 
+          type: "PTN", 
+          cutoff: 63, 
+          popular: ["Pertanian", "Ekonomi", "MIPA", "Teknik"], 
+          prodi: {
+            "Agribisnis": 68.8,
+            "Manajemen": 68.2,
+            "Akuntansi": 67.6,
+            "Matematika": 67.1,
+            "Peternakan": 66.5,
+            "Teknik Sipil": 66.0,
+            "Ekonomi Pembangunan": 65.4,
+            "Teknologi Hasil Pertanian": 64.9,
+            "Ilmu Hukum": 64.3,
+            "Biologi": 63.8
+          }
+        },
+        { 
+          name: "Universitas Timor", 
+          type: "PTN", 
+          cutoff: 63, 
+          popular: ["Pertanian", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Agribisnis": 68.6,
+            "Manajemen": 68.0,
+            "Akuntansi": 67.4,
+            "Peternakan": 66.9,
+            "Matematika": 66.3,
+            "Teknologi Hasil Pertanian": 65.8,
+            "Ekonomi Pembangunan": 65.2,
+            "Ilmu Tanah": 64.7,
+            "Biologi": 64.1,
+            "Ilmu Hukum": 63.6
+          }
+        },
+        { 
+          name: "Universitas Sembilanbelas November Kolaka", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["Pertanian", "Ekonomi", "MIPA", "Teknik"], 
+          prodi: {
+            "Agribisnis": 69.3,
+            "Manajemen": 68.7,
+            "Akuntansi": 68.1,
+            "Teknologi Hasil Pertanian": 67.6,
+            "Matematika": 67.0,
+            "Peternakan": 66.5,
+            "Ekonomi Pembangunan": 65.9,
+            "Teknik Sipil": 65.4,
+            "Ilmu Hukum": 64.8,
+            "Biologi": 64.3
+          }
+        },
+        { 
+          name: "Universitas Sulawesi Tenggara", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["MIPA", "Pertanian", "Ekonomi"], 
+          prodi: {
+            "Matematika": 69.1,
+            "Agribisnis": 68.5,
+            "Manajemen": 67.9,
+            "Akuntansi": 67.4,
+            "Biologi": 66.8,
+            "Teknologi Hasil Pertanian": 66.3,
+            "Perikanan": 65.7,
+            "Ekonomi Pembangunan": 65.2,
+            "Ilmu Tanah": 64.6,
+            "Peternakan": 64.1
+          }
+        },
+        { 
+          name: "Universitas Negeri Manado", 
+          type: "PTN", 
+          cutoff: 69, 
+          popular: ["Pendidikan", "MIPA", "Ekonomi", "Teknik"], 
+          prodi: {
+            "Pendidikan Matematika": 74.8,
+            "Matematika": 74.2,
+            "Pendidikan Bahasa Inggris": 73.6,
+            "Akuntansi": 73.1,
+            "Pendidikan IPA": 72.5,
+            "Manajemen": 72.0,
+            "Teknik Elektro": 71.4,
+            "Pendidikan Ekonomi": 70.9,
+            "Biologi": 70.3,
+            "Pendidikan Fisika": 69.8
+          }
+        },
+        { 
+          name: "UIN Sunan Gunung Djati Bandung", 
+          type: "PTN", 
+          cutoff: 73, 
+          popular: ["Agama Islam", "Ekonomi", "Ilmu Sosial", "MIPA", "Psikologi"], 
+          prodi: {
+            "Pendidikan Agama Islam": 78.9,
+            "Ilmu Al-Quran dan Tafsir": 78.4,
+            "Hukum Keluarga Islam (Ahwal Syakhshiyyah)": 78.2,
+            "Pendidikan Guru Madrasah Ibtidaiyah": 77.9,
+            "Ekonomi Syariah": 77.6,
+            "Manajemen": 77.0,
+            "Akuntansi": 76.5,
+            "Perbankan Syariah": 76.3,
+            "Psikologi": 75.9,
+            "Ilmu Komunikasi": 75.4,
+            "Ilmu Politik": 75.2,
+            "Tadris Matematika": 74.8,
+            "Matematika": 74.3,
+            "Biologi": 73.9,
+            "Tadris Bahasa Inggris": 74.5,
+            "Tadris Bahasa Arab": 74.2,
+            "Tadris IPA": 73.8,
+            "Sistem Informasi": 75.6,
+            "Teknik Informatika": 75.8,
+            "Ilmu Hadis": 78.1,
+            "Sejarah Peradaban Islam": 76.1,
+            "Bahasa dan Sastra Arab": 75.0,
+            "Bimbingan Konseling Islam": 75.7,
+            "Manajemen Pendidikan Islam": 76.8
+          }
+        },
+        { 
+          name: "UIN Sultan Maulana Hasanuddin Banten", 
+          type: "PTN", 
+          cutoff: 70, 
+          popular: ["Agama Islam", "Ekonomi", "Ilmu Sosial", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 75.6,
+            "Hukum Keluarga Islam": 74.9,
+            "Ekonomi Syariah": 74.3,
+            "Manajemen": 73.7,
+            "Akuntansi": 73.2,
+            "Tadris Matematika": 72.6,
+            "Ilmu Komunikasi": 72.1,
+            "Matematika": 71.5,
+            "Tadris Bahasa Inggris": 71.0,
+            "Ilmu Al-Quran dan Tafsir": 70.4
+          }
+        },
+        { 
+          name: "UIN Sayyid Ali Rahmatullah Tulungagung", 
+          type: "PTN", 
+          cutoff: 69, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA", "Ilmu Sosial"], 
+          prodi: {
+            "Pendidikan Agama Islam": 74.4,
+            "Hukum Keluarga Islam": 73.7,
+            "Ekonomi Syariah": 73.1,
+            "Manajemen": 72.5,
+            "Tadris Matematika": 72.0,
+            "Akuntansi": 71.4,
+            "Matematika": 70.9,
+            "Tadris Bahasa Inggris": 70.3,
+            "Ilmu Komunikasi": 69.8,
+            "Ilmu Al-Quran dan Tafsir": 69.2
+          }
+        },
+        { 
+          name: "UIN Kiai Haji Achmad Siddiq Jember", 
+          type: "PTN", 
+          cutoff: 68, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 73.6,
+            "Hukum Keluarga Islam": 72.9,
+            "Ekonomi Syariah": 72.3,
+            "Manajemen": 71.7,
+            "Tadris Matematika": 71.2,
+            "Akuntansi": 70.6,
+            "Matematika": 70.1,
+            "Tadris Bahasa Inggris": 69.5,
+            "Biologi": 69.0,
+            "Ilmu Al-Quran dan Tafsir": 68.4
+          }
+        },
+        { 
+          name: "UIN Sultan Aji Muhammad Idris Samarinda", 
+          type: "PTN", 
+          cutoff: 67, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 72.5,
+            "Hukum Keluarga Islam": 71.8,
+            "Ekonomi Syariah": 71.2,
+            "Manajemen": 70.6,
+            "Tadris Matematika": 70.1,
+            "Akuntansi": 69.5,
+            "Matematika": 69.0,
+            "Tadris Bahasa Inggris": 68.4,
+            "Biologi": 67.9,
+            "Ilmu Al-Quran dan Tafsir": 67.3
+          }
+        },
+        { 
+          name: "UIN Datokarama Palu", 
+          type: "PTN", 
+          cutoff: 66, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 71.8,
+            "Hukum Keluarga Islam": 71.1,
+            "Ekonomi Syariah": 70.5,
+            "Manajemen": 69.9,
+            "Tadris Matematika": 69.4,
+            "Akuntansi": 68.8,
+            "Matematika": 68.3,
+            "Tadris Bahasa Inggris": 67.7,
+            "Ilmu Al-Quran dan Tafsir": 67.2,
+            "Biologi": 66.6
+          }
+        },
+        { 
+          name: "UIN Sultan Qaimuddin Kendari", 
+          type: "PTN", 
+          cutoff: 66, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 71.6,
+            "Hukum Keluarga Islam": 70.9,
+            "Ekonomi Syariah": 70.3,
+            "Manajemen": 69.7,
+            "Tadris Matematika": 69.2,
+            "Akuntansi": 68.6,
+            "Matematika": 68.1,
+            "Tadris Bahasa Inggris": 67.5,
+            "Ilmu Al-Quran dan Tafsir": 67.0,
+            "Biologi": 66.4
+          }
+        },
+        { 
+          name: "UIN Mahmud Yunus Batusangkar", 
+          type: "PTN", 
+          cutoff: 67, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 72.3,
+            "Hukum Keluarga Islam": 71.6,
+            "Ekonomi Syariah": 71.0,
+            "Tadris Matematika": 70.4,
+            "Manajemen": 69.9,
+            "Akuntansi": 69.3,
+            "Matematika": 68.8,
+            "Tadris Bahasa Inggris": 68.2,
+            "Ilmu Al-Quran dan Tafsir": 67.7,
+            "Biologi": 67.1
+          }
+        },
+        { 
+          name: "UIN Fatmawati Sukarno Bengkulu", 
+          type: "PTN", 
+          cutoff: 66, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 71.5,
+            "Hukum Keluarga Islam": 70.8,
+            "Ekonomi Syariah": 70.2,
+            "Manajemen": 69.6,
+            "Tadris Matematika": 69.1,
+            "Akuntansi": 68.5,
+            "Matematika": 68.0,
+            "Tadris Bahasa Inggris": 67.4,
+            "Ilmu Al-Quran dan Tafsir": 66.9,
+            "Biologi": 66.3
+          }
+        },
+        { 
+          name: "Universitas Negeri Gorontalo", 
+          type: "PTN", 
+          cutoff: 67, 
+          popular: ["Pendidikan", "MIPA", "Ekonomi", "Pertanian"], 
+          prodi: {
+            "Pendidikan Matematika": 72.5,
+            "Matematika": 71.9,
+            "Pendidikan Bahasa Inggris": 71.3,
+            "Akuntansi": 70.8,
+            "Pendidikan IPA": 70.2,
+            "Manajemen": 69.7,
+            "Agribisnis": 69.1,
+            "Pendidikan Ekonomi": 68.6,
+            "Biologi": 68.0,
+            "Teknologi Hasil Perikanan": 67.5
+          }
+        },
+        { 
+          name: "Universitas Papua", 
+          type: "PTN", 
+          cutoff: 62, 
+          popular: ["Pertanian", "Ekonomi", "MIPA", "Teknik"], 
+          prodi: {
+            "Agribisnis": 67.8,
+            "Manajemen": 67.2,
+            "Perikanan": 66.6,
+            "Matematika": 66.1,
+            "Akuntansi": 65.5,
+            "Peternakan": 65.0,
+            "Ekonomi Pembangunan": 64.4,
+            "Teknologi Hasil Pertanian": 63.9,
+            "Biologi": 63.3,
+            "Teknik Sipil": 62.8
+          }
+        },
+        { 
+          name: "Universitas Negeri Papua", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["Pendidikan", "MIPA", "Ekonomi"], 
+          prodi: {
+            "Pendidikan Matematika": 69.8,
+            "Matematika": 69.2,
+            "Pendidikan Bahasa Inggris": 68.6,
+            "Akuntansi": 68.1,
+            "Pendidikan IPA": 67.5,
+            "Manajemen": 67.0,
+            "Pendidikan Ekonomi": 66.4,
+            "Biologi": 65.9,
+            "Pendidikan Fisika": 65.3,
+            "Ekonomi Pembangunan": 64.8
+          }
+        },
+        { 
+          name: "Universitas Sulawesi Tenggara", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["MIPA", "Pertanian", "Ekonomi"], 
+          prodi: {
+            "Matematika": 69.1,
+            "Agribisnis": 68.5,
+            "Manajemen": 67.9,
+            "Akuntansi": 67.4,
+            "Biologi": 66.8,
+            "Teknologi Hasil Pertanian": 66.3,
+            "Perikanan": 65.7,
+            "Ekonomi Pembangunan": 65.2,
+            "Ilmu Tanah": 64.6,
+            "Peternakan": 64.1
+          }
+        },
+        { 
+          name: "Universitas Muhammadiyah Malang", 
+          type: "PTN", 
+          cutoff: 72, 
+          popular: ["Teknik", "Ekonomi", "Kedokteran", "Hukum"], 
+          prodi: {
+            "Pendidikan Dokter": 81.5,
+            "Teknik Informatika": 78.8,
+            "Ilmu Hukum": 78.2,
+            "Akuntansi": 77.6,
+            "Manajemen": 77.1,
+            "Teknik Elektro": 76.5,
+            "Teknik Sipil": 76.0,
+            "Psikologi": 75.4,
+            "Farmasi": 74.9,
+            "Ilmu Komunikasi": 74.3
+          }
+        },
+        { 
+          name: "Universitas Muhammadiyah Surakarta", 
+          type: "PTN", 
+          cutoff: 70, 
+          popular: ["Teknik", "Ekonomi", "Kedokteran", "Pendidikan"], 
+          prodi: {
+            "Pendidikan Dokter": 79.8,
+            "Teknik Informatika": 76.5,
+            "Akuntansi": 75.9,
+            "Manajemen": 75.3,
+            "Ilmu Hukum": 74.8,
+            "Farmasi": 74.2,
+            "Pendidikan Matematika": 73.7,
+            "Teknik Sipil": 73.1,
+            "Psikologi": 72.6,
+            "Ilmu Komunikasi": 72.0
+          }
+        },
+        { 
+          name: "Universitas Muhammadiyah Yogyakarta", 
+          type: "PTN", 
+          cutoff: 71, 
+          popular: ["Teknik", "Ekonomi", "Kedokteran", "Hukum"], 
+          prodi: {
+            "Pendidikan Dokter": 80.5,
+            "Teknik Informatika": 77.8,
+            "Ilmu Hukum": 77.2,
+            "Akuntansi": 76.6,
+            "Manajemen": 76.1,
+            "Farmasi": 75.5,
+            "Teknik Elektro": 75.0,
+            "Psikologi": 74.4,
+            "Teknik Sipil": 73.9,
+            "Ilmu Komunikasi": 73.3
+          }
+        },
+        { 
+          name: "Universitas Muhammadiyah Jakarta", 
+          type: "PTN", 
+          cutoff: 69, 
+          popular: ["Teknik", "Ekonomi", "Hukum", "Ilmu Sosial"], 
+          prodi: {
+            "Teknik Informatika": 75.8,
+            "Ilmu Hukum": 75.2,
+            "Akuntansi": 74.6,
+            "Manajemen": 74.1,
+            "Teknik Elektro": 73.5,
+            "Teknik Sipil": 73.0,
+            "Ilmu Komunikasi": 72.4,
+            "Psikologi": 71.9,
+            "Ekonomi Pembangunan": 71.3,
+            "Hubungan Internasional": 70.8
+          }
+        },
+        { 
+          name: "Universitas Islam Indonesia", 
+          type: "PTN", 
+          cutoff: 73, 
+          popular: ["Teknik", "Ekonomi", "Hukum", "Psikologi"], 
+          prodi: {
+            "Teknik Informatika": 79.2,
+            "Teknik Sipil": 78.6,
+            "Ilmu Hukum": 78.1,
+            "Akuntansi": 77.5,
+            "Psikologi": 77.0,
+            "Manajemen": 76.4,
+            "Teknik Industri": 75.9,
+            "Arsitektur": 75.3,
+            "Farmasi": 74.8,
+            "Ilmu Komunikasi": 74.2
+          }
+        },
+        { 
+          name: "Universitas Ahmad Dahlan", 
+          type: "PTN", 
+          cutoff: 68, 
+          popular: ["Farmasi", "Teknik", "Ekonomi", "Pendidikan"], 
+          prodi: {
+            "Farmasi": 75.5,
+            "Teknik Informatika": 74.9,
+            "Akuntansi": 74.3,
+            "Manajemen": 73.8,
+            "Pendidikan Matematika": 73.2,
+            "Teknik Elektro": 72.7,
+            "Ilmu Hukum": 72.1,
+            "Psikologi": 71.6,
+            "Pendidikan Bahasa Inggris": 71.0,
+            "Matematika": 70.5
+          }
+        },
+        { 
+          name: "Universitas Islam Bandung", 
+          type: "PTN", 
+          cutoff: 70, 
+          popular: ["Kedokteran", "Teknik", "Ekonomi", "Hukum"], 
+          prodi: {
+            "Pendidikan Dokter": 79.2,
+            "Teknik Informatika": 76.8,
+            "Ilmu Hukum": 76.2,
+            "Farmasi": 75.6,
+            "Akuntansi": 75.1,
+            "Psikologi": 74.5,
+            "Manajemen": 74.0,
+            "Teknik Sipil": 73.4,
+            "Arsitektur": 72.9,
+            "Ilmu Komunikasi": 72.3
+          }
+        },
+        { 
+          name: "Universitas Islam Negeri Sjech M. Djamil Djambek Bukittinggi", 
+          type: "PTN", 
+          cutoff: 65, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Agama Islam": 70.8,
+            "Ekonomi Syariah": 70.2,
+            "Hukum Keluarga Islam": 69.6,
+            "Tadris Matematika": 69.1,
+            "Manajemen": 68.5,
+            "Akuntansi": 68.0,
+            "Matematika": 67.4,
+            "Tadris Bahasa Inggris": 66.9,
+            "Ilmu Al-Quran dan Tafsir": 66.3,
+            "Biologi": 65.8
+          }
+        },
+        { 
+          name: "Universitas Islam Negeri Raden Mas Said Surakarta", 
+          type: "PTN", 
+          cutoff: 69, 
+          popular: ["Agama Islam", "Ekonomi", "MIPA", "Ilmu Sosial"], 
+          prodi: {
+            "Pendidikan Agama Islam": 74.6,
+            "Hukum Keluarga Islam": 73.9,
+            "Ekonomi Syariah": 73.3,
+            "Manajemen": 72.7,
+            "Akuntansi": 72.2,
+            "Tadris Matematika": 71.6,
+            "Matematika": 71.1,
+            "Ilmu Komunikasi": 70.5,
+            "Tadris Bahasa Inggris": 70.0,
+            "Ilmu Al-Quran dan Tafsir": 69.4
+          }
+        },
+        { 
+          name: "Universitas Malikussaleh", 
+          type: "PTN", 
+          cutoff: 66, 
+          popular: ["Teknik", "Ekonomi", "Pertanian", "MIPA"], 
+          prodi: {
+            "Teknik Informatika": 71.6,
+            "Manajemen": 71.0,
+            "Akuntansi": 70.4,
+            "Agribisnis": 69.9,
+            "Teknik Sipil": 69.3,
+            "Matematika": 68.8,
+            "Ilmu Hukum": 68.2,
+            "Ekonomi Pembangunan": 67.7,
+            "Teknologi Hasil Pertanian": 67.1,
+            "Teknik Elektro": 66.6
+          }
+        },
+        { 
+          name: "Universitas Syiah Kuala", 
+          type: "PTN", 
+          cutoff: 75, 
+          popular: ["Teknik", "Kedokteran", "Ekonomi", "Hukum", "MIPA"], 
+          prodi: {
+            "Pendidikan Dokter": 86.5,
+            "Teknik Informatika": 82.8,
+            "Kedokteran Hewan": 82.2,
+            "Ilmu Hukum": 81.6,
+            "Akuntansi": 81.1,
+            "Farmasi": 80.5,
+            "Manajemen": 80.0,
+            "Teknik Sipil": 79.4,
+            "Matematika": 78.9,
+            "Teknik Elektro": 78.3
+          }
+        },
+        { 
+          name: "Universitas Pattimura", 
+          type: "PTN", 
+          cutoff: 64, 
+          popular: ["Ekonomi", "Teknik", "Pertanian", "MIPA"], 
+          prodi: {
+            "Manajemen": 69.3,
+            "Teknik Informatika": 68.7,
+            "Akuntansi": 68.1,
+            "Agribisnis": 67.6,
+            "Matematika": 67.0,
+            "Teknik Sipil": 66.5,
+            "Ekonomi Pembangunan": 65.9,
+            "Ilmu Hukum": 65.4,
+            "Teknologi Hasil Perikanan": 64.8,
+            "Perikanan": 64.3
+          }
+        },
+        { 
+          name: "Universitas Negeri Malang", 
+          type: "PTN", 
+          cutoff: 70, 
+          popular: ["Pendidikan", "Teknik", "Ekonomi", "MIPA"], 
+          prodi: {
+            "Pendidikan Matematika": 75.4,
+            "Teknik Informatika": 74.8,
+            "Akuntansi": 74.2,
+            "Matematika": 73.7,
+            "Pendidikan Bahasa Inggris": 73.1,
+            "Manajemen": 72.5,
+            "Teknik Elektro": 72.0,
+            "Pendidikan Fisika": 71.4,
+            "Ekonomi Pembangunan": 70.9,
+            "Teknik Sipil": 70.3
+          }
+        },
+        { 
+          name: "Universitas Halu Oleo", 
+          type: "PTN", 
+          cutoff: 66, 
+          popular: ["Teknik", "Ekonomi", "Pertanian", "MIPA"], 
+          prodi: {
+            "Teknik Informatika": 71.8,
+            "Manajemen": 71.2,
+            "Akuntansi": 70.6,
+            "Agribisnis": 70.1,
+            "Matematika": 69.5,
+            "Teknik Sipil": 69.0,
+            "Ilmu Hukum": 68.4,
+            "Ekonomi Pembangunan": 67.9,
+            "Farmasi": 67.3,
+            "Teknologi Hasil Pertanian": 66.8
+          }
+        }
+      ];
+
+      // Function to calculate prodi-specific score
+      function calculateProdiScore(prodiName, allNilai) {
+        const { matematika, bahasa_indonesia, bahasa_inggris, mapel_1, mapel_2, mapel_3 } = allNilai;
+        
+        // Determine which subjects to use based on prodi
+        const prodiLower = prodiName.toLowerCase();
+        
+        // Engineering/Technical programs - use Math, Physics, English
+        if (prodiLower.includes('teknik') || prodiLower.includes('informatika') || 
+            prodiLower.includes('komputer') || prodiLower.includes('elektro') || 
+            prodiLower.includes('mesin') || prodiLower.includes('sipil') ||
+            prodiLower.includes('arsitektur') || prodiLower.includes('industri')) {
+          // For IPA: Math, Physics (mapel_1), English
+          // Weight: 40% Math, 30% Physics, 20% English, 10% Indonesian
+          return (matematika * 0.4) + (mapel_1 * 0.3) + (bahasa_inggris * 0.2) + (bahasa_indonesia * 0.1);
+        }
+        
+        // Science programs (Math, Physics, Chemistry, Biology) - use Math and related sciences
+        else if (prodiLower.includes('matematika') || prodiLower.includes('fisika') || 
+                 prodiLower.includes('kimia') || prodiLower.includes('biologi') ||
+                 prodiLower.includes('farmasi') || prodiLower.includes('kedokteran')) {
+          // Weight: 35% Math, 30% Science1, 25% Science2, 10% English
+          return (matematika * 0.35) + (mapel_1 * 0.3) + (mapel_2 * 0.25) + (bahasa_inggris * 0.1);
+        }
+        
+        // Business/Economics programs - use Math, Economics/Geography, English
+        else if (prodiLower.includes('ekonomi') || prodiLower.includes('manajemen') || 
+                 prodiLower.includes('akuntansi') || prodiLower.includes('bisnis') ||
+                 prodiLower.includes('administrasi')) {
+          // For IPS: Math, Economics (mapel_2), English
+          // Weight: 35% Math, 30% Economics, 25% English, 10% Indonesian
+          return (matematika * 0.35) + (mapel_2 * 0.3) + (bahasa_inggris * 0.25) + (bahasa_indonesia * 0.1);
+        }
+        
+        // Law/Social Sciences - use Indonesian, Social subjects, English
+        else if (prodiLower.includes('hukum') || prodiLower.includes('politik') ||
+                 prodiLower.includes('pemerintahan') || prodiLower.includes('sosiologi')) {
+          // Weight: 35% Indonesian, 30% Social subject, 25% English, 10% Math
+          return (bahasa_indonesia * 0.35) + (mapel_3 * 0.3) + (bahasa_inggris * 0.25) + (matematika * 0.1);
+        }
+        
+        // Communication/Psychology - balanced approach
+        else if (prodiLower.includes('komunikasi') || prodiLower.includes('psikologi') ||
+                 prodiLower.includes('hubungan internasional')) {
+          // Weight: 30% English, 30% Indonesian, 20% Social, 20% Math
+          return (bahasa_inggris * 0.3) + (bahasa_indonesia * 0.3) + (mapel_3 * 0.2) + (matematika * 0.2);
+        }
+        
+        // Language/Literature programs - focus on languages
+        else if (prodiLower.includes('sastra') || prodiLower.includes('pendidikan bahasa') ||
+                 prodiLower.includes('bahasa')) {
+          // Weight: 40% Target language, 30% Indonesian, 20% English, 10% Social
+          if (prodiLower.includes('inggris')) {
+            return (bahasa_inggris * 0.4) + (bahasa_indonesia * 0.3) + (mapel_3 * 0.2) + (matematika * 0.1);
+          } else {
+            return (bahasa_indonesia * 0.4) + (bahasa_inggris * 0.3) + (mapel_3 * 0.2) + (matematika * 0.1);
+          }
+        }
+        
+        // Agriculture programs - use Science subjects
+        else if (prodiLower.includes('pertanian') || prodiLower.includes('agri') ||
+                 prodiLower.includes('peternakan') || prodiLower.includes('perikanan') ||
+                 prodiLower.includes('kehutanan') || prodiLower.includes('pangan')) {
+          // Weight: 30% Biology/Science1, 30% Chemistry/Science2, 20% Math, 20% Indonesian
+          return (mapel_1 * 0.3) + (mapel_2 * 0.3) + (matematika * 0.2) + (bahasa_indonesia * 0.2);
+        }
+        
+        // Education programs - balanced with focus on subject
+        else if (prodiLower.includes('pendidikan')) {
+          if (prodiLower.includes('matematika') || prodiLower.includes('fisika') || prodiLower.includes('ipa')) {
+            return (matematika * 0.35) + (mapel_1 * 0.3) + (bahasa_indonesia * 0.2) + (bahasa_inggris * 0.15);
+          } else if (prodiLower.includes('ekonomi')) {
+            return (matematika * 0.3) + (mapel_2 * 0.3) + (bahasa_indonesia * 0.25) + (bahasa_inggris * 0.15);
+          } else {
+            return (bahasa_indonesia * 0.35) + (bahasa_inggris * 0.25) + (matematika * 0.2) + (mapel_1 * 0.2);
+          }
+        }
+        
+        // Design/Arts programs
+        else if (prodiLower.includes('desain') || prodiLower.includes('seni') ||
+                 prodiLower.includes('multimedia') || prodiLower.includes('grafis')) {
+          // Weight: 30% Related subject, 25% Indonesian, 25% English, 20% Math
+          return (mapel_3 * 0.3) + (bahasa_indonesia * 0.25) + (bahasa_inggris * 0.25) + (matematika * 0.2);
+        }
+        
+        // Default: balanced approach using all subjects
+        else {
+          return (matematika + bahasa_indonesia + bahasa_inggris + mapel_1 + mapel_2 + mapel_3) / 6;
+        }
+      }
+
+      // Accreditation bonus based on school quality
+      const accreditationBonus = {
+        'A': 7,
+        'B': 4,
+        'C': 2,
+        'Belum Terakreditasi': 0
+      };
+
+      // Achievement bonus based on achievement level
+      let achievementBonus = 0;
+      let achievementLevel = 'Tidak ada';
+      
+      if (hasAchievements) {
+        const kejuaraanLower = kejuaraanText.toLowerCase();
+        
+        // Check for competition level keywords
+        if (kejuaraanLower.includes('internasional') || kejuaraanLower.includes('dunia') || kejuaraanLower.includes('olimpiade internasional')) {
+          achievementBonus = 12;
+          achievementLevel = 'Internasional';
+        } else if (kejuaraanLower.includes('nasional') || kejuaraanLower.includes('indonesia') || kejuaraanLower.includes('olimpiade nasional')) {
+          achievementBonus = 8;
+          achievementLevel = 'Nasional';
+        } else if (kejuaraanLower.includes('provinsi') || kejuaraanLower.includes('regional')) {
+          achievementBonus = 5;
+          achievementLevel = 'Provinsi';
+        } else if (kejuaraanLower.includes('kabupaten') || kejuaraanLower.includes('kota') || kejuaraanLower.includes('kab')) {
+          achievementBonus = 3;
+          achievementLevel = 'Kabupaten/Kota';
+        } else if (kejuaraanLower.includes('sekolah') || kejuaraanLower.includes('internal')) {
+          achievementBonus = 1;
+          achievementLevel = 'Sekolah';
+        } else {
+          achievementBonus = 4;
+          achievementLevel = 'Lainnya';
+        }
+        
+        // Additional bonus for winning position
+        if (kejuaraanLower.includes('juara 1') || kejuaraanLower.includes('juara i') || kejuaraanLower.includes('emas') || kejuaraanLower.includes('gold')) {
+          achievementBonus += 3;
+        } else if (kejuaraanLower.includes('juara 2') || kejuaraanLower.includes('juara ii') || kejuaraanLower.includes('perak') || kejuaraanLower.includes('silver')) {
+          achievementBonus += 2;
+        } else if (kejuaraanLower.includes('juara 3') || kejuaraanLower.includes('juara iii') || kejuaraanLower.includes('perunggu') || kejuaraanLower.includes('bronze')) {
+          achievementBonus += 1;
+        }
+      }
+      
+      // Calculate total adjusted score
+      const schoolBonus = accreditationBonus[akreditasiSekolah] || 0;
+      const adjustedNilai = nilaiRataRata + achievementBonus + schoolBonus;
+
+      // Filter by education level
+      let matchedUniversities = universities.filter(uni => {
+        // Filter by jenjang
+        if (jenjangTujuan === 'D3' || jenjangTujuan === 'D4') {
+          // For diploma, prefer Politeknik but also include PTN
+          return true;
+        } else if (jenjangTujuan === 'S1') {
+          // For S1, prefer PTN but also include Politeknik
+          return true;
+        }
+        return true;
+      });
+
+      // Filter by fakultas match
+      matchedUniversities = matchedUniversities.filter(uni => {
+        const fakultasMatch = uni.popular.some(fak => 
+          fakultasTujuan.toLowerCase().includes(fak.toLowerCase()) || 
+          fak.toLowerCase().includes(fakultasTujuan.toLowerCase())
+        );
+        return fakultasMatch;
+      });
+
+      if (matchedUniversities.length === 0) {
+        matchedUniversities = universities;
+      }
+      
+      // Sort by jenjang preference
+      matchedUniversities.sort((a, b) => {
+        if (jenjangTujuan === 'D3' || jenjangTujuan === 'D4') {
+          if (a.type === 'Politeknik' && b.type !== 'Politeknik') return -1;
+          if (a.type !== 'Politeknik' && b.type === 'Politeknik') return 1;
+        } else if (jenjangTujuan === 'S1') {
+          if (a.type === 'PTN' && b.type !== 'PTN') return -1;
+          if (a.type !== 'PTN' && b.type === 'PTN') return 1;
+        }
+        return 0;
+      });
+
+      const results = matchedUniversities.map(uni => {
+        // Find matching prodi or select the first one
+        let selectedProdi = '';
+        let prodiPassingGrade = 0;
+        let matchCategory = 'other'; // 'exact', 'fakultas', 'other'
+        
+        // Try to find matching program with more flexible matching
+        const prodiKeys = Object.keys(uni.prodi);
+        const prodiTujuanLower = prodiTujuan.toLowerCase().trim();
+        
+        // First try: exact or very close match
+        let matchingProdi = prodiKeys.find(p => {
+          const pLower = p.toLowerCase();
+          return pLower === prodiTujuanLower || 
+                 pLower.includes(prodiTujuanLower) || 
+                 prodiTujuanLower.includes(pLower);
+        });
+        
+        // Second try: partial word matching for common abbreviations and variations
+        if (!matchingProdi) {
+          // Remove common words and try matching key terms
+          const prodiKeywords = prodiTujuanLower
+            .replace(/\b(ilmu|teknik|pendidikan|program studi|prodi|jurusan)\b/g, '')
+            .trim()
+            .split(/\s+/);
+          
+          matchingProdi = prodiKeys.find(p => {
+            const pLower = p.toLowerCase();
+            return prodiKeywords.some(keyword => 
+              keyword.length > 3 && (pLower.includes(keyword) || keyword.includes(pLower))
+            );
+          });
+        }
+        
+        // Third try: look for similar field prodi if exact match not found
+        if (!matchingProdi) {
+          // Group similar fields
+          const fieldGroups = {
+            'informatika': ['teknik informatika', 'ilmu komputer', 'sistem informasi', 'teknologi informasi', 'teknik komputer'],
+            'kedokteran': ['pendidikan dokter', 'kedokteran', 'kedokteran gigi', 'kedokteran hewan'],
+            'teknik elektro': ['teknik elektro', 'teknik telekomunikasi', 'teknik elektronika'],
+            'manajemen': ['manajemen', 'manajemen bisnis', 'administrasi bisnis', 'bisnis'],
+            'akuntansi': ['akuntansi', 'akuntansi manajemen', 'akuntansi syariah'],
+            'hukum': ['ilmu hukum', 'hukum', 'hukum keluarga'],
+            'ekonomi': ['ekonomi', 'ekonomi pembangunan', 'ekonomi syariah'],
+            'matematika': ['matematika', 'pendidikan matematika', 'tadris matematika'],
+            'bahasa inggris': ['bahasa inggris', 'sastra inggris', 'pendidikan bahasa inggris', 'tadris bahasa inggris'],
+            'komunikasi': ['ilmu komunikasi', 'komunikasi', 'jurnalistik'],
+            'psikologi': ['psikologi'],
+            'arsitektur': ['arsitektur', 'desain interior'],
+            'teknik sipil': ['teknik sipil', 'teknik sipil dan lingkungan'],
+            'farmasi': ['farmasi', 'analisis farmasi'],
+            'biologi': ['biologi', 'pendidikan biologi'],
+            'fisika': ['fisika', 'pendidikan fisika'],
+            'kimia': ['kimia', 'teknik kimia', 'kimia industri'],
+            'pertanian': ['agribisnis', 'agroteknologi', 'teknologi pertanian', 'agronomi'],
+            'perikanan': ['budidaya perikanan', 'teknologi hasil perikanan', 'perikanan']
+          };
+          
+          // Find which group the target prodi belongs to
+          let targetGroup = null;
+          for (const [group, variants] of Object.entries(fieldGroups)) {
+            if (variants.some(v => prodiTujuanLower.includes(v) || v.includes(prodiTujuanLower))) {
+              targetGroup = variants;
+              break;
+            }
+          }
+          
+          // If we found a group, look for any prodi in that group
+          if (targetGroup) {
+            matchingProdi = prodiKeys.find(p => {
+              const pLower = p.toLowerCase();
+              return targetGroup.some(v => pLower.includes(v) || v.includes(pLower));
+            });
+          }
+        }
+        
+        // Check if fakultas matches
+        const fakultasMatch = uni.popular.some(fak => 
+          fakultasTujuan.toLowerCase().includes(fak.toLowerCase()) || 
+          fak.toLowerCase().includes(fakultasTujuan.toLowerCase())
+        );
+        
+        if (matchingProdi) {
+          selectedProdi = matchingProdi;
+          prodiPassingGrade = uni.prodi[matchingProdi];
+          
+          if (fakultasMatch) {
+            matchCategory = 'exact'; // Both fakultas and prodi match
+          } else {
+            matchCategory = 'fakultas'; // Only prodi matches (treat as fakultas level match)
+          }
+        } else {
+          // If no match found at all, select the most relevant prodi from the university
+          // Prefer prodi from matching fakultas if available
+          if (fakultasMatch) {
+            // Find prodi related to the fakultas
+            const fakultasRelatedProdi = prodiKeys.find(p => {
+              const pLower = p.toLowerCase();
+              return uni.popular.some(fak => {
+                const fakLower = fak.toLowerCase();
+                return (fakultasTujuan.toLowerCase().includes(fakLower) || fakLower.includes(fakultasTujuan.toLowerCase())) &&
+                       (pLower.includes(fakLower) || fakLower.includes(pLower));
+              });
+            });
+            
+            selectedProdi = fakultasRelatedProdi || prodiKeys[0];
+            prodiPassingGrade = uni.prodi[selectedProdi];
+            matchCategory = 'fakultas';
+          } else {
+            selectedProdi = prodiKeys[0];
+            prodiPassingGrade = uni.prodi[selectedProdi];
+            matchCategory = 'other';
+          }
+        }
+
+        // Calculate prodi-specific score for this student
+        const prodiSpecificScore = calculateProdiScore(selectedProdi, allNilai);
+        const prodiAdjustedScore = prodiSpecificScore + achievementBonus + schoolBonus;
+
+        // Adjust passing grade based on jenjang
+        let adjustedPassingGrade = prodiPassingGrade;
+        if (jenjangTujuan === 'D3') {
+          adjustedPassingGrade = prodiPassingGrade * 0.85; // D3 typically 15% lower
+        } else if (jenjangTujuan === 'D4') {
+          adjustedPassingGrade = prodiPassingGrade * 0.90; // D4 typically 10% lower
+        }
+        
+        // Calculate percentage based on passing grade comparison using prodi-specific score
+        const diff = prodiAdjustedScore - adjustedPassingGrade;
+        let persentase = 0;
+        let reason = '';
+        
+        // Build achievement info text
+        let achievementInfo = '';
+        if (achievementBonus > 0) {
+          achievementInfo = ` Prestasi tingkat ${achievementLevel} memberikan bonus nilai +${achievementBonus} poin yang sangat memperkuat profil Anda.`;
+        }
+        
+        // More strict calculation based on actual score difference
+        if (diff >= 10) {
+          persentase = 92 + Math.floor(Math.random() * 6);
+          reason = `Nilai spesifik prodi Anda (${prodiAdjustedScore.toFixed(1)}) sangat melampaui passing grade ${jenjangTujuan} ${selectedProdi} (${adjustedPassingGrade.toFixed(1)}). Bonus dari akreditasi sekolah ${akreditasiSekolah} (+${accreditationBonus[akreditasiSekolah]}).${achievementInfo} Peluang lolos sangat tinggi!`;
+        } else if (diff >= 7) {
+          persentase = 85 + Math.floor(Math.random() * 6);
+          reason = `Nilai spesifik prodi Anda (${prodiAdjustedScore.toFixed(1)}) jauh melampaui passing grade ${jenjangTujuan} ${selectedProdi} (${adjustedPassingGrade.toFixed(1)}). Akreditasi sekolah ${akreditasiSekolah} memberikan nilai tambah.${achievementInfo} Peluang lolos sangat baik!`;
+        } else if (diff >= 4) {
+          persentase = 75 + Math.floor(Math.random() * 7);
+          reason = `Nilai spesifik prodi Anda (${prodiAdjustedScore.toFixed(1)}) berada di atas passing grade ${jenjangTujuan} ${selectedProdi} (${adjustedPassingGrade.toFixed(1)}). Keunggulan dari akreditasi sekolah ${akreditasiSekolah}.${achievementInfo} Peluang lolos baik!`;
+        } else if (diff >= 2) {
+          persentase = 65 + Math.floor(Math.random() * 8);
+          reason = `Nilai spesifik prodi Anda (${prodiAdjustedScore.toFixed(1)}) cukup kompetitif dengan passing grade ${jenjangTujuan} ${selectedProdi} (${adjustedPassingGrade.toFixed(1)}). Bonus akreditasi sekolah ${akreditasiSekolah}.${achievementInfo} Peluang lolos cukup baik.`;
+        } else if (diff >= 0) {
+          persentase = 55 + Math.floor(Math.random() * 8);
+          reason = `Nilai spesifik prodi Anda (${prodiAdjustedScore.toFixed(1)}) mendekati passing grade ${jenjangTujuan} ${selectedProdi} (${adjustedPassingGrade.toFixed(1)}). Persaingan ketat, pastikan portofolio lengkap.${achievementInfo}`;
+        } else if (diff >= -3) {
+          persentase = 40 + Math.floor(Math.random() * 10);
+          reason = `Nilai spesifik prodi Anda (${prodiAdjustedScore.toFixed(1)}) sedikit di bawah passing grade ${jenjangTujuan} ${selectedProdi} (${adjustedPassingGrade.toFixed(1)}). Persaingan sangat ketat, pertimbangkan jenjang D3 atau universitas lain.${achievementInfo}`;
+        } else if (diff >= -6) {
+          persentase = 25 + Math.floor(Math.random() * 10);
+          reason = `Nilai spesifik prodi Anda (${prodiAdjustedScore.toFixed(1)}) cukup jauh di bawah passing grade ${jenjangTujuan} ${selectedProdi} (${adjustedPassingGrade.toFixed(1)}). Sangat disarankan memilih jenjang D3 atau universitas alternatif.${achievementInfo}`;
+        } else if (diff >= -10) {
+          persentase = 15 + Math.floor(Math.random() * 8);
+          reason = `Nilai spesifik prodi Anda (${prodiAdjustedScore.toFixed(1)}) jauh di bawah passing grade ${jenjangTujuan} ${selectedProdi} (${adjustedPassingGrade.toFixed(1)}). Sangat disarankan memilih jenjang D3 dengan passing grade lebih rendah.${achievementInfo}`;
+        } else {
+          persentase = 5 + Math.floor(Math.random() * 8);
+          reason = `Nilai spesifik prodi Anda (${prodiAdjustedScore.toFixed(1)}) sangat jauh di bawah passing grade ${jenjangTujuan} ${selectedProdi} (${adjustedPassingGrade.toFixed(1)}). Sangat tidak disarankan untuk prodi ini. Pilih universitas atau prodi lain yang lebih sesuai.${achievementInfo}`;
+        }
+
+        return {
+          university: uni.name,
+          type: uni.type,
+          prodi: selectedProdi,
+          jenjang: jenjangTujuan,
+          passingGrade: prodiPassingGrade,
+          adjustedPassingGrade: adjustedPassingGrade.toFixed(1),
+          persentase: Math.min(98, persentase),
+          reason: reason,
+          nilaiAnda: prodiAdjustedScore.toFixed(1),
+          nilaiRataRata: nilaiRataRata.toFixed(1),
+          prodiSpecificScore: prodiSpecificScore.toFixed(1),
+          achievementLevel: achievementLevel,
+          achievementBonus: achievementBonus,
+          matchCategory: matchCategory
+        };
+      });
+
+      // Sort by match category first, then by percentage
+      results.sort((a, b) => {
+        // Priority order: exact > fakultas > other
+        const categoryOrder = { exact: 0, fakultas: 1, other: 2 };
+        const categoryDiff = categoryOrder[a.matchCategory] - categoryOrder[b.matchCategory];
+        
+        if (categoryDiff !== 0) {
+          return categoryDiff; // Sort by category first
+        }
+        
+        return b.persentase - a.persentase; // Then sort by percentage within same category
+      });
+      
+      return results.slice(0, 10);
+    }
+
+    function getAlternativeRecommendations(jurusanAsal, nilaiRataRata) {
+      const alternatives = {
+        'IPA': [
+          { prodi: "Teknik Informatika", minScore: 75 },
+          { prodi: "Teknik Elektro", minScore: 73 },
+          { prodi: "Farmasi", minScore: 78 },
+          { prodi: "Matematika", minScore: 72 },
+          { prodi: "Fisika", minScore: 70 },
+          { prodi: "Kimia", minScore: 70 },
+          { prodi: "Biologi", minScore: 68 },
+          { prodi: "Arsitektur", minScore: 75 }
+        ],
+        'IPS': [
+          { prodi: "Akuntansi", minScore: 75 },
+          { prodi: "Manajemen", minScore: 73 },
+          { prodi: "Ilmu Komunikasi", minScore: 72 },
+          { prodi: "Ilmu Hukum", minScore: 76 },
+          { prodi: "Hubungan Internasional", minScore: 78 },
+          { prodi: "Administrasi Bisnis", minScore: 70 },
+          { prodi: "Psikologi", minScore: 74 },
+          { prodi: "Ilmu Pemerintahan", minScore: 70 }
+        ],
+        'Bahasa': [
+          { prodi: "Sastra Indonesia", minScore: 70 },
+          { prodi: "Sastra Inggris", minScore: 72 },
+          { prodi: "Pendidikan Bahasa Inggris", minScore: 71 },
+          { prodi: "Ilmu Komunikasi", minScore: 72 },
+          { prodi: "Hubungan Internasional", minScore: 75 },
+          { prodi: "Jurnalistik", minScore: 71 },
+          { prodi: "Antropologi", minScore: 68 },
+          { prodi: "Ilmu Sejarah", minScore: 67 }
+        ]
+      };
+
+      const jurusanAlternatives = alternatives[jurusanAsal] || [];
+      return jurusanAlternatives.filter(alt => nilaiRataRata >= alt.minScore - 5).slice(0, 6);
+    }
+
+    let allData = [];
+
+    const dataHandler = {
+      onDataChanged(data) {
+        allData = data;
+      }
+    };
+
+    async function initializeApp() {
+      const initResult = await window.dataSdk.init(dataHandler);
+      if (!initResult.isOk) {
+        console.error("Failed to initialize data SDK");
+      }
+    }
+
+    async function initElementSdk() {
+      if (window.elementSdk) {
+        await window.elementSdk.init({
+          defaultConfig,
+          onConfigChange,
+          mapToCapabilities: (config) => ({
+            recolorables: [
+              {
+                get: () => config.background_color || defaultConfig.background_color,
+                set: (value) => {
+                  config.background_color = value;
+                  window.elementSdk.setConfig({ background_color: value });
+                }
+              },
+              {
+                get: () => config.surface_color || defaultConfig.surface_color,
+                set: (value) => {
+                  config.surface_color = value;
+                  window.elementSdk.setConfig({ surface_color: value });
+                }
+              },
+              {
+                get: () => config.text_color || defaultConfig.text_color,
+                set: (value) => {
+                  config.text_color = value;
+                  window.elementSdk.setConfig({ text_color: value });
+                }
+              },
+              {
+                get: () => config.primary_action_color || defaultConfig.primary_action_color,
+                set: (value) => {
+                  config.primary_action_color = value;
+                  window.elementSdk.setConfig({ primary_action_color: value });
+                }
+              },
+              {
+                get: () => config.secondary_action_color || defaultConfig.secondary_action_color,
+                set: (value) => {
+                  config.secondary_action_color = value;
+                  window.elementSdk.setConfig({ secondary_action_color: value });
+                }
+              }
+            ],
+            borderables: [],
+            fontEditable: {
+              get: () => config.font_family || defaultConfig.font_family,
+              set: (value) => {
+                config.font_family = value;
+                window.elementSdk.setConfig({ font_family: value });
+              }
+            },
+            fontSizeable: {
+              get: () => config.font_size || defaultConfig.font_size,
+              set: (value) => {
+                config.font_size = value;
+                window.elementSdk.setConfig({ font_size: value });
+              }
+            }
+          }),
+          mapToEditPanelValues: (config) => new Map([
+            ["judul_utama", config.judul_utama || defaultConfig.judul_utama],
+            ["deskripsi_hero", config.deskripsi_hero || defaultConfig.deskripsi_hero],
+            ["judul_form", config.judul_form || defaultConfig.judul_form],
+            ["tombol_submit", config.tombol_submit || defaultConfig.tombol_submit],
+            ["teks_footer", config.teks_footer || defaultConfig.teks_footer]
+          ])
+        });
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      await initializeApp();
+      await initElementSdk();
+
+      const form = document.getElementById('prediction-form');
+      const submitBtn = document.getElementById('submit-btn');
+      const submitText = document.getElementById('submit-text');
+      const resultSection = document.getElementById('result-section');
+      const resetBtn = document.getElementById('reset-btn');
+      const jurusanSelect = document.getElementById('jurusan-asal');
+
+      // Dynamic subject labels based on major
+      const subjectLabels = {
+        'IPA': ['Fisika', 'Kimia', 'Biologi'],
+        'IPS': ['Geografi', 'Ekonomi', 'Sosiologi'],
+        'Bahasa': ['Sastra Indonesia', 'Sastra Inggris', 'Antropologi']
+      };
+
+      // Update subject labels when major changes
+      jurusanSelect.addEventListener('change', (e) => {
+        const jurusan = e.target.value;
+        if (jurusan && subjectLabels[jurusan]) {
+          const labels = subjectLabels[jurusan];
+          document.getElementById('label-mapel-1').textContent = labels[0];
+          document.getElementById('label-mapel-2').textContent = labels[1];
+          document.getElementById('label-mapel-3').textContent = labels[2];
+        }
+      });
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        if (allData.length >= 999) {
+          const messageDiv = document.createElement('div');
+          messageDiv.className = 'mt-4 p-4 bg-red-50 border border-red-200 rounded-lg text-red-700 text-center';
+          messageDiv.textContent = 'Batas maksimum 999 prediksi telah tercapai. Silakan hubungi administrator.';
+          form.appendChild(messageDiv);
+          setTimeout(() => messageDiv.remove(), 5000);
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitText.innerHTML = '<div class="loading-spinner mx-auto"></div>';
+
+        const nilaiMatematika = parseFloat(document.getElementById('nilai-matematika').value);
+        const nilaiBahasaIndonesia = parseFloat(document.getElementById('nilai-bahasa-indonesia').value);
+        const nilaiBahasaInggris = parseFloat(document.getElementById('nilai-bahasa-inggris').value);
+        const nilaiMapel1 = parseFloat(document.getElementById('nilai-mapel-1').value);
+        const nilaiMapel2 = parseFloat(document.getElementById('nilai-mapel-2').value);
+        const nilaiMapel3 = parseFloat(document.getElementById('nilai-mapel-3').value);
+        const nilaiRataRata = (nilaiMatematika + nilaiBahasaIndonesia + nilaiBahasaInggris + nilaiMapel1 + nilaiMapel2 + nilaiMapel3) / 6;
+
+        const formData = {
+          nama: document.getElementById('nama').value,
+          asal_sekolah: document.getElementById('asal-sekolah').value,
+          akreditasi_sekolah: document.getElementById('akreditasi-sekolah').value,
+          jurusan_asal: document.getElementById('jurusan-asal').value,
+          nilai_matematika: nilaiMatematika,
+          nilai_bahasa_indonesia: nilaiBahasaIndonesia,
+          nilai_bahasa_inggris: nilaiBahasaInggris,
+          nilai_mapel_1: nilaiMapel1,
+          nilai_mapel_2: nilaiMapel2,
+          nilai_mapel_3: nilaiMapel3,
+          nilai_rata_rata: parseFloat(nilaiRataRata.toFixed(2)),
+          kejuaraan: document.getElementById('kejuaraan').value,
+          fakultas_tujuan: document.getElementById('fakultas-tujuan').value,
+          prodi_tujuan: document.getElementById('prodi-tujuan').value,
+          jenjang_tujuan: document.getElementById('jenjang-tujuan').value
+        };
+
+        await new Promise(resolve => setTimeout(resolve, 1500));
+
+        const hasAchievements = formData.kejuaraan.trim().toLowerCase() !== 'tidak ada' && formData.kejuaraan.trim().length > 10;
+        
+        // Prepare all grades for calculation
+        const allNilai = {
+          matematika: nilaiMatematika,
+          bahasa_indonesia: nilaiBahasaIndonesia,
+          bahasa_inggris: nilaiBahasaInggris,
+          mapel_1: nilaiMapel1,
+          mapel_2: nilaiMapel2,
+          mapel_3: nilaiMapel3
+        };
+        
+        const predictions = predictUniversities(
+          formData.jurusan_asal,
+          formData.nilai_rata_rata,
+          formData.fakultas_tujuan,
+          formData.prodi_tujuan,
+          hasAchievements,
+          formData.akreditasi_sekolah,
+          formData.jenjang_tujuan,
+          formData.kejuaraan,
+          allNilai
+        );
+
+        const alternativeProdi = getAlternativeRecommendations(formData.jurusan_asal, formData.nilai_rata_rata);
+
+        const record = {
+          id: Date.now().toString(),
+          nama: formData.nama,
+          asal_sekolah: formData.asal_sekolah,
+          akreditasi_sekolah: formData.akreditasi_sekolah,
+          jurusan_asal: formData.jurusan_asal,
+          nilai_matematika: formData.nilai_matematika,
+          nilai_bahasa_indonesia: formData.nilai_bahasa_indonesia,
+          nilai_bahasa_inggris: formData.nilai_bahasa_inggris,
+          nilai_mapel_1: formData.nilai_mapel_1,
+          nilai_mapel_2: formData.nilai_mapel_2,
+          nilai_mapel_3: formData.nilai_mapel_3,
+          nilai_rata_rata: formData.nilai_rata_rata,
+          kejuaraan: formData.kejuaraan,
+          fakultas_tujuan: formData.fakultas_tujuan,
+          prodi_tujuan: formData.prodi_tujuan,
+          jenjang_tujuan: formData.jenjang_tujuan,
+          rekomendasi_utama: predictions[0].university + ' - ' + predictions[0].jenjang + ' ' + predictions[0].prodi,
+          rekomendasi_alternatif: alternativeProdi.length > 0 ? alternativeProdi.map(a => a.prodi).join(', ') : 'Tidak ada',
+          tanggal_submit: new Date().toISOString()
+        };
+
+        const createResult = await window.dataSdk.create(record);
+
+        if (createResult.isOk) {
+          const recommendationsContainer = document.getElementById('recommendations-container');
+          recommendationsContainer.innerHTML = '';
+
+          let currentCategory = null;
+          let rankCounter = 1;
+
+          predictions.forEach((pred, index) => {
+            // Add category header when category changes
+            if (pred.matchCategory !== currentCategory) {
+              currentCategory = pred.matchCategory;
+              const categoryHeader = document.createElement('div');
+              
+              if (pred.matchCategory === 'exact') {
+                categoryHeader.className = 'bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-xl mb-4';
+                if (index > 0) categoryHeader.className += ' mt-6';
+                categoryHeader.innerHTML = `
+                  <h4 class="text-lg font-bold mb-1">🎯 Sesuai Pilihan Anda</h4>
+                  <p class="text-sm opacity-90">Universitas dengan fakultas DAN program studi yang Anda pilih</p>
+                `;
+              } else if (pred.matchCategory === 'fakultas') {
+                categoryHeader.className = 'bg-gradient-to-r from-blue-500 to-blue-600 text-white p-4 rounded-xl mb-4 mt-6';
+                categoryHeader.innerHTML = `
+                  <h4 class="text-lg font-bold mb-1">📚 Fakultas Serupa</h4>
+                  <p class="text-sm opacity-90">Universitas dengan fakultas yang sama namun program studi berbeda</p>
+                `;
+              } else {
+                categoryHeader.className = 'bg-gradient-to-r from-purple-500 to-purple-600 text-white p-4 rounded-xl mb-4 mt-6';
+                categoryHeader.innerHTML = `
+                  <h4 class="text-lg font-bold mb-1">🔄 Alternatif Lainnya</h4>
+                  <p class="text-sm opacity-90">Rekomendasi universitas alternatif sesuai profil nilai Anda</p>
+                `;
+              }
+              
+              recommendationsContainer.appendChild(categoryHeader);
+            }
+
+            let rankBadge, rankEmoji, rankText;
+            if (rankCounter === 1) {
+              rankBadge = 'bg-yellow-500';
+              rankEmoji = '🥇';
+              rankText = `REKOMENDASI #${rankCounter}`;
+            } else if (rankCounter === 2) {
+              rankBadge = 'bg-gray-400';
+              rankEmoji = '🥈';
+              rankText = `REKOMENDASI #${rankCounter}`;
+            } else if (rankCounter === 3) {
+              rankBadge = 'bg-orange-600';
+              rankEmoji = '🥉';
+              rankText = `REKOMENDASI #${rankCounter}`;
+            } else {
+              rankBadge = 'bg-blue-500';
+              rankEmoji = '📍';
+              rankText = `REKOMENDASI #${rankCounter}`;
+            }
+
+            const typeLabel = pred.type === 'Politeknik' ? '🎓 Politeknik' : '🏛️ PTN';
+            const jenjangBadge = pred.jenjang === 'S1' ? '🎓 S1' : pred.jenjang === 'D4' ? '📘 D4' : '📗 D3';
+            
+            // Add match indicator
+            let matchBadge = '';
+            if (pred.matchCategory === 'exact') {
+              matchBadge = '<span class="bg-green-500 text-white px-2 py-1 rounded text-xs font-semibold">✓ SESUAI PILIHAN</span>';
+            } else if (pred.matchCategory === 'fakultas') {
+              matchBadge = '<span class="bg-blue-500 text-white px-2 py-1 rounded text-xs font-semibold">≈ FAKULTAS SAMA</span>';
+            }
+            
+            const card = document.createElement('div');
+            card.className = 'bg-gradient-to-r from-purple-50 to-blue-50 p-5 rounded-xl border-2 border-purple-200';
+            card.innerHTML = `
+              <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="${rankBadge} text-white px-3 py-1 rounded-full text-xs font-bold">${rankEmoji} ${rankText}</span>
+                  <span class="bg-indigo-100 text-indigo-700 px-2 py-1 rounded text-xs font-semibold">${typeLabel}</span>
+                  <span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs font-semibold">${jenjangBadge}</span>
+                  ${matchBadge}
+                </div>
+                <span class="text-2xl font-bold ${pred.persentase >= 70 ? 'text-green-600' : pred.persentase >= 50 ? 'text-yellow-600' : 'text-orange-600'}">${pred.persentase}%</span>
+              </div>
+              <h4 class="text-lg font-bold text-gray-800 mb-2">${pred.university}</h4>
+              <p class="text-gray-700 text-sm mb-1"><span class="font-semibold">Program Studi:</span> ${pred.prodi}</p>
+              <p class="text-gray-600 text-xs mb-1"><span class="font-semibold">Passing Grade ${pred.jenjang}:</span> ${pred.adjustedPassingGrade}</p>
+              ${pred.achievementBonus > 0 ? `<p class="text-purple-600 text-xs mb-2"><span class="font-semibold">🏆 Prestasi:</span> ${pred.achievementLevel} (+${pred.achievementBonus} poin)</p>` : ''}
+              <div class="mt-3 pt-3 border-t border-purple-200">
+                <p class="text-xs ${pred.persentase >= 70 ? 'text-green-700' : pred.persentase >= 50 ? 'text-yellow-700' : 'text-orange-700'} font-semibold mb-2">
+                  ${pred.persentase >= 70 ? '✓ Peluang Sangat Baik' : pred.persentase >= 50 ? '⚠ Peluang Cukup' : '⚡ Peluang Rendah'}
+                </p>
+                <p class="text-xs text-blue-600 mb-2">
+                  📊 Nilai rata-rata: ${pred.nilaiRataRata} | Nilai untuk prodi ini: ${pred.prodiSpecificScore}
+                </p>
+                <p class="text-xs text-gray-700 leading-relaxed">
+                  ${pred.reason}
+                </p>
+              </div>
+            `;
+            recommendationsContainer.appendChild(card);
+            rankCounter++;
+          });
+
+          // Display alternative recommendations
+          const alternativeContainer = document.getElementById('alternative-recommendations');
+          alternativeContainer.innerHTML = '';
+          
+          alternativeProdi.forEach((alt, index) => {
+            const altCard = document.createElement('div');
+            altCard.className = 'bg-white p-4 rounded-lg border border-blue-200';
+            altCard.innerHTML = `
+              <div class="flex items-center justify-between">
+                <div>
+                  <p class="font-bold text-gray-800">${alt.prodi}</p>
+                  <p class="text-xs text-gray-600">Minimum nilai: ${alt.minScore}</p>
+                </div>
+                <span class="text-blue-600 font-bold">���</span>
+              </div>
+            `;
+            alternativeContainer.appendChild(altCard);
+          });
+
+          form.classList.add('hidden');
+          resultSection.classList.remove('hidden');
+          window.scrollTo({ top: resultSection.offsetTop - 100, behavior: 'smooth' });
+        } else {
+          const errorDiv = document.createElement('div');
+          errorDiv.className = 'mt-4 p-4 bg-red-50 border border-red-200 rounded-lg text-red-700 text-center';
+          errorDiv.textContent = 'Terjadi kesalahan saat menyimpan data. Silakan coba lagi.';
+          form.appendChild(errorDiv);
+          setTimeout(() => errorDiv.remove(), 5000);
+        }
+
+        submitBtn.disabled = false;
+        submitText.textContent = window.elementSdk?.config?.tombol_submit || defaultConfig.tombol_submit;
+      });
+
+      resetBtn.addEventListener('click', () => {
+        form.reset();
+        form.classList.remove('hidden');
+        resultSection.classList.add('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9afc4ee5a47c603f',t:'MTc2NjAzNjI0NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
